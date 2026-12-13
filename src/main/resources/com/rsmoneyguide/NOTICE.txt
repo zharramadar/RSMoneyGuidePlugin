@@ -1,0 +1,11 @@
+The reviewed.tsv requirement data adapts the Money making guide and its subpages
+by OSRS Wiki contributors. The same CC BY-NC-SA 3.0 license applies to this
+adapted data. The plugin converts requirements to level, quest and diary
+checks and adds review notes for conditions that need confirmation.
+
+https://oldschool.runescape.wiki/w/Money_making_guide
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+
+Each row identifies the source subpage by name and its MediaWiki revision ID.
+For a specific revision, append the ID to https://oldschool.runescape.wiki/w/Special:PermanentLink/
+The plugin's guide button links to the current page and its contributor history.

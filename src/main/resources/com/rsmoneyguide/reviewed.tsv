@@ -1,0 +1,549 @@
+# Guide	Revision	Fields hash	Skills hash	Requirements	Review note
+Aerial fishing	15427986	6b7b4bc50bb4aa06ea947ea2	b99fe5b21430adc729e7bd7d	Fishing=43 Hunter=35 ~Fishing=99 ~Hunter=99	-
+Barbarian assault high gambles	15336395	301882733ddae932be44fec1	652aa1b28386ce2af0e6caac	Ranged=50 ~Ranged=80 ~KANDARIN_HARD	-
+Barrows	15416381	b21f507c9110b04b3b2c0c6d	5f34a087bbc7bb7e75a23efc	~Prayer=43 ~Attack=70 ~Strength=70 ~Defence=70 Magic=50 Ranged=50 ~Magic=75 ~Ranged=75 PRIEST_IN_PERIL	-
+Bird house trapping	15371620	c90bc6332cb90b899542705a	0079e8729449b597701bd7b1	Hunter=5 ~Magic=49 BONE_VOYAGE	Check digsite pendant access and bird house tier.
+Blast mining	14931967	caecb166eacdaf9c401c6a9c	da6da883776b2d457bf5ce4f	Mining=43 ~Mining=75	-
+Blessing unblessed symbols	15104046	14d844ca68dbf14a8593972f	17831e5d8c8be1035046801b	Prayer=31	-
+Brewing chef's delight(m)	15263613	36302d0adb6ee18137180915	e1f176d15372ec42ce53d7a3	Cooking=54 GHOSTS_AHOY THE_GIANT_DWARF CABIN_FEVER CHILDREN_OF_THE_SUN	-
+Brewing greenman's ale(m)	15263612	e977c2df272e2f99e1a17cec	a4f4005d6db9a6b0286827fc	Cooking=40 GHOSTS_AHOY THE_GIANT_DWARF CABIN_FEVER CHILDREN_OF_THE_SUN	-
+Buying ale from the Rising Sun Inn	14381436	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Buying battlestaves from Zaff	15420994	220f1a003d54f5c9849407ac	e3b0c44298fc1c149afbf4c8	VARROCK_ELITE	-
+Buying beer	14764374	b8f73519cd0172014abc8415	e3b0c44298fc1c149afbf4c8	CHILDREN_OF_THE_SUN	-
+Buying beer tankards	14355584	128122353c58d054c3745a4d	e3b0c44298fc1c149afbf4c8	+THE_GIANT_DWARF THE_FREMENNIK_TRIALS TROLL_STRONGHOLD DEATH_PLATEAU FREMENNIK_EASY	-
+Buying feather packs	14368997	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Buying iron ore from Ordan	14980914	b772d93c999a3f64bc069c0c	e3b0c44298fc1c149afbf4c8	+THE_GIANT_DWARF	-
+Buying jug packs	14391610	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Buying kebabs in Al Kharid	14380680	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Buying kegs of beer	14932002	f793ba592feaa89af221942a	e3b0c44298fc1c149afbf4c8	THE_FREMENNIK_TRIALS	-
+Buying mixed hide bases	15368908	a9ecace7c879cd7aab9791d9	69f01bfd7be2991acbcfb3b1	Hunter=46 CHILDREN_OF_THE_SUN	-
+Buying monkey nuts	14554985	64449ae263425998a2e3fd9c	e3b0c44298fc1c149afbf4c8	MONKEY_MADNESS_II	-
+Buying pies	14994160	2c820d764ae8d81d7333ca95	ab5b2c2716e9e692eacd1df3	Cooking=32 ~Cooking=99	-
+Buying Relicym's balm	15368907	48c822090a3b0532d9846616	e3b0c44298fc1c149afbf4c8	ZOGRE_FLESH_EATERS	-
+Buying steel nails	15321554	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Buying team capes	14876465	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Casting Bones to Bananas	15174068	3b2e68a2020e949b930e052c	eb4b49706d1a1ef0add03a60	Magic=15	-
+Casting Hunter kit	15402990	79fb0e0b19a47e3c9eb7c40f	02e7547bb5ee5ad3f3c1eb70	Magic=71 DREAM_MENTOR	-
+Casting plank make	15146408	a819e3cac4e76976eed6947a	695ba0877118701ad76d672b	Magic=86 DREAM_MENTOR	-
+Casting Spin Flax	14845053	285ea9a168be0e81c9ec44a7	f839a10dc9cc5aca89401413	Magic=76 LUNAR_DIPLOMACY	-
+Casting Superglass Make	15317774	78176b46aaa7ac9cbf233849	3754ba3d3bae2e3823196114	Magic=77 LUNAR_DIPLOMACY	-
+Casting Tan Leather	15317778	1de2166934fb6e9f90fb12b6	b0a582ff4b4b6bb47eaca935	Magic=78 LUNAR_DIPLOMACY FREMENNIK_HARD	-
+Catching anglerfish	15395613	aeb28d3ed038b2e7581bffd3	4560063a82ec49ec8808fd48	Fishing=82 ~Fishing=94	-
+Catching dark crabs	15373683	4f41f395f00e8586a1818bf5	a72d57ce249092758d3e58ca	Fishing=85	-
+Catching infernal eels	15143234	f4b398436b4f0e82fb815fe1	62a32eef405d0aa206f9d95e	Fishing=80 ~Fishing=99 Herblore=25 PRIEST_IN_PERIL|+HEROES_QUEST	Check Fight Cave completion and oily fishing rod access.
+Catching lobsters	14355587	01263e137f1dd53bd4041754	3dffa89b0282016c9abc12ee	Fishing=40 ~Fishing=60	-
+Catching minnows	14381276	cd45af4f204422259db14249	701cd99b2b6bb038c5b6648b	Fishing=82 FISHING_CONTEST	Check full angler outfit access with Kylie Minnow.
+Catching rainbow crabs	15101394	d36d7f93fb44e6ed951c79d1	e3322d775009cae7fadb951b	Hunter=77 Sailing=64 Construction=10 PANDEMONIUM	-
+Catching raw karambwan	15377796	31303f35e459d034eaeadbf9	c90c83d07a9cf26811cc4064	Fishing=65 *FAIRYTALE_II__CURE_A_QUEEN TAI_BWO_WANNAI_TRIO	-
+Catching sacred eels	14381244	417ace4d1fc2ea62897a056f	f16611f97b51303fe268334c	Fishing=87 ~Fishing=99 Cooking=72 ~Cooking=96 REGICIDE	Speak to High Priestess Zul-Harcinqa first.
+Catching sardines & herring	14957916	e24a906ac797770422703997	b7b9de212362b70c2905287b	Fishing=10 ~Fishing=30 ~Combat=15	-
+Catching sharks with shark lure	15353018	69a6d36f5c3761713a556dc6	f17f7e5ec9d750022b239167	Fishing=76 ~Fishing=90	-
+Catching shrimp & anchovies	14957332	14578038618fb067a4bb5506	a0192474857121369c4461e6	Fishing=15	-
+Catching snowy knights	15428356	0ca4eac9e03260fc41febd91	527f6977a06f1a7a1c666dca	Hunter=35 *FAIRYTALE_II__CURE_A_QUEEN	-
+Catching snowy knights (Brittle Isle)	15428639	9ba0b7c110e112954a0c7392	881793e723470942bf800440	Sailing=81 Construction=69 Hunter=35 PANDEMONIUM	-
+Catching tuna & swordfish (free-to-play)	14483592	97f6dfe72e24004c2e51f9ce	d8c1434ccb9a3ae81b065c04	Fishing=50 ~Fishing=60	-
+Chambers of Xeric (Challenge Mode)	15307403	3b5e8ea3385d5bdae4eb1c72	90ee509c69202269af159e84	~Attack=95 ~Strength=95 ~Defence=95 ~Magic=95 ~Ranged=95 ~Prayer=85 ~Woodcutting=84 ~Mining=80 ~KINGS_RANSOM	Check team size and combat setup.
+Chambers of Xeric (Normal Mode)	15374781	7a92fcae95b9e243f7a6f2cb	7aa8c07edc19c51ab387fd29	~Attack=90 ~Strength=90 ~Defence=90 ~Magic=90 ~Ranged=90 ~Prayer=74 ~Woodcutting=70 ~Mining=70 ~KINGS_RANSOM	Check team size and combat setup.
+Charging air orbs	15358452	42d6d0ca786dbe98962bd2a2	3c8f445f43e86502b5e3acc7	Magic=66	-
+Charging and alchemising bracelets of ethereum	14830679	5db6211c4843c6c156f2efd6	8669f7fdf780cee43260d4b9	Magic=55	-
+Charging earth orbs	15276204	4b8cfd5b4c9063aae2422008	38441be7579533e0f604b87b	Magic=60	-
+Charging fire orbs	14881533	f2fe54668b7ef56e98949afe	162c65cf99df17f00caafe80	Magic=63 ~Agility=70	-
+Charging water orbs	14550764	7b1a98e821ca5da9067e4090	63b1d56c2bc45992e6d3af8d	Magic=56 ~Agility=70	-
+Chopping infected roots	15375009	238bba7f7f94e53cc8dead1e	35b4a54e96042977dec01200	Woodcutting=80 THE_FINAL_DAWN	-
+Chopping the engorged bloodwood tree	15398161	0d26389568c74ae42de56e8d	015138fa7bd0412451425c77	Woodcutting=77 ~Fletching=90 THE_BLOOD_MOON_RISES	-
+Claiming Dynamite from Thirus	14971420	5a05157ca0df5171c933e1ed	e3b0c44298fc1c149afbf4c8	KOUREND_ELITE	-
+Claiming pure essence from Wizard Cromperty	15374612	49e99ce392c1130cbe7e11a5	7fa320178f9181438fe854d5	ARDOUGNE_ELITE	-
+Claiming runes from Lundail	15374615	44ea0f5802e1f626c97cfd11	fefecdfb7880068cc4773dad	WILDERNESS_ELITE	-
+Cleaning grimy avantoe	14355638	ad28a25eedb02cfd047a2883	13fa2a977e950ee423e64a9e	Herblore=48 DRUIDIC_RITUAL	-
+Cleaning grimy cadantine	14355637	44a5b8303cacb1e767786e2c	996bae0fc8fa3d9aac38646e	Herblore=65 DRUIDIC_RITUAL	-
+Cleaning grimy dwarf weed	12278440	3f1be2da80c2b5ac5ad5d75f	53501981cbe9fb27597af342	Herblore=70 DRUIDIC_RITUAL	-
+Cleaning grimy guam leaves	14381281	d72b7f13bd333083ff46b164	511709d3625829662851ee8e	Herblore=3 DRUIDIC_RITUAL	-
+Cleaning grimy harralander	14381447	f5d6ae97c5054edee6d42bca	c3f230b4dee72345bf725d5c	Herblore=20 DRUIDIC_RITUAL	-
+Cleaning grimy irit leaves	14355632	1ad78fb8013a849d4e78ece9	aa50fe7528ff077b3a5d4958	Herblore=40 DRUIDIC_RITUAL	-
+Cleaning grimy kwuarm	14355579	480dae2bc0c155068640e692	7c95428a1f67b0ef4b84084c	Herblore=54 DRUIDIC_RITUAL	-
+Cleaning grimy lantadyme	14381446	71f70cd62568d36d75b363b0	04af1bcaf5325dde4f0a88f5	Herblore=67 DRUIDIC_RITUAL	-
+Cleaning grimy marrentill	12278447	eb0cba32fa17a3693635afbb	a90e6fc5b3a0f101b5be4542	Herblore=5 DRUIDIC_RITUAL	-
+Cleaning grimy ranarr weed	14373013	8317bff503a38530d9553f28	65c0152b298503c51ab49d25	Herblore=25 DRUIDIC_RITUAL	-
+Cleaning grimy snapdragon	14355577	1b66c6331d8db9254357693f	3e2ea344dc844dba0b078102	Herblore=59 DRUIDIC_RITUAL	-
+Cleaning grimy tarromin	14355633	53962fc83fe193a7027ff633	e19864b5c8eaf01e4bed43fb	Herblore=11 DRUIDIC_RITUAL	-
+Cleaning grimy toadflax	14399247	83bd06af2d7dcf8b7c0a2a11	bb3b52f8eaf47d6579b7ff49	Herblore=30 DRUIDIC_RITUAL	-
+Cleaning grimy torstol	15272641	ea92f8996373ffa06b4e5d57	97c8f0d957ab34ca879a3132	Herblore=75 DRUIDIC_RITUAL	-
+Climbing the Agility Pyramid	14871802	d464489883c779430570f313	9e2c85a632c7ea937ccefc92	Agility=30 ~Agility=60 Hitpoints=20	-
+Collecting air talismans	15010937	f361ef7bd8dd3456b2c53527	e3b0c44298fc1c149afbf4c8	!RUNE_MYSTERIES	Avoid advancing Rune Mysteries past the first conversation.
+Collecting and tanning cowhide	15265661	291f8ae245fea2595386487a	e3b0c44298fc1c149afbf4c8	-	-
+Collecting anti-dragon shields	14381449	a2a0323a75b3f498a1a23949	b7f451837a2622b8a89538f1	DRAGON_SLAYER_I	-
+Collecting anti-dragon shields (free-to-play)	14286022	e33a798c5151a2f09cdf261f	e3b0c44298fc1c149afbf4c8	DRAGON_SLAYER_I	-
+Collecting ashes	15386459	63a5081776c11a48fcceed83	886f94ad1bad60651d2edd7f	Firemaking=30 ~Firemaking=45	-
+Collecting beer glasses	15118236	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Collecting big bones from the Bone Yard	14716893	d36096bec8be91d7915e8036	9c2488b16d86c1625cd9cac5	~Prayer=25	-
+Collecting black scimitars from Ardougne Castle	15430765	c7c716d0f6f151ccda4851f1	682d1ab52c8c7a0ebc0d3d1a	Thieving=61 PLAGUE_CITY	-
+Collecting bronze pickaxes	15414479	c416195a05ab3082006639fb	e3b0c44298fc1c149afbf4c8	BELOW_ICE_MOUNTAIN	-
+Collecting chaos runes	15424373	1d01fe59fcd8d9e50387e63e	264c4aa929920ea51bd65519	Magic=25 ~Defence=20	-
+Collecting climbing boots	15114558	0fbecfe4115531aebd292a44	b7f451837a2622b8a89538f1	DEATH_PLATEAU	-
+Collecting cosmic runes	14381451	def4cae99ce3ee54243bf956	c4c5c3d9fd4b2c652c540d79	~Prayer=43	-
+Collecting eclipse red bottles	15424140	b8f73519cd0172014abc8415	e3b0c44298fc1c149afbf4c8	CHILDREN_OF_THE_SUN	-
+Collecting fish food	14385382	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Collecting garlic	14216376	b07313f37d4d0b6c36ae55d0	e3b0c44298fc1c149afbf4c8	-	-
+Collecting iron ore	14719651	448cf8312d065d8e7977c026	e3b0c44298fc1c149afbf4c8	-	-
+Collecting jangerberries	14355789	f33ebf862de035904417967d	03ecba394f48e30feb72f586	Agility=10	-
+Collecting monk's robes	14372233	50c8e0595d37f75d566f1a1e	3d663e606780258a700b719d	Prayer=31	-
+Collecting mort myre fungi	15409377	afb3f8f1296fd92518fd408b	2b8c868a33308b05f8b9c549	~Construction=80 PRIEST_IN_PERIL *FAIRYTALE_II__CURE_A_QUEEN *NATURE_SPIRIT	-
+Collecting nature runes	14381445	a244e0ba619dd6364c71b9b6	5a5d9ece44b8ce71a983da57	~Prayer=43 Magic=33	-
+Collecting red spiders' eggs (free-to-play)	15392181	a3471007d45cabff24f2e36f	7407eeec675b9640ddf5a072	~Combat=69	-
+Collecting ruby rings	15423913	8de4997927cff62d5b0bceb6	8669f7fdf780cee43260d4b9	~Magic=55	Verify Robes of Ruin progress.
+Collecting snape grass	15392914	8fc2ab44128a7e4e09d4bd91	00f3ff3f74cfde5f43e43fcd	~Magic=72 ~THE_FREMENNIK_TRIALS ~LUNAR_DIPLOMACY	-
+Collecting spades	14107401	8fd452b9d7d2f043465b7cf4	e3b0c44298fc1c149afbf4c8	-	-
+Collecting steel platebodies	14856630	a7b24f82b8431037b241d590	2aef01d609c332d07921f582	~Prayer=43 Magic=25	-
+Collecting steel platebodies (High Alchemy)	15422969	ae89238b4f19fdf073ad1393	2005f805231a492aa0a762f2	Magic=55 ~Prayer=43 ~Woodcutting=57	-
+Collecting tinderboxes	14912496	b07313f37d4d0b6c36ae55d0	e3b0c44298fc1c149afbf4c8	-	-
+Collecting white berries	14389376	f8d43235e6686c0555045559	fb6fc0469d9aa56d9934dc61	Agility=56 REGICIDE +MOURNINGS_END_PART_I	-
+Collecting wine of Zamorak	15314792	63f64436bb0aba6dec42c54d	9809637391a86900fda0dbfc	Magic=33 ~Hitpoints=20 Total=500	-
+Collecting wine of zamorak (Deep Wilderness Dungeon)	15294036	a8899127a9ca18eb1960d1c4	0c8340e5cfd7b964e850cdbd	Magic=33 ~Agility=46	-
+Collecting wine of zamorak (free-to-play)	15293976	15fb08dfe07d3a0097693bcb	6d66f52b278f68ddfa46cd03	Magic=37 Free=500	-
+Completing elite clues (urium remains)	15392179	015df47b2d0c8f51f71587d3	d602e107c212ce9178573d00	Firemaking=95 SHADES_OF_MORTTON	Individual clue steps have additional requirements.
+Completing The Corrupted Gauntlet	14997893	48479775575d71c1b2731635	5d7393acfb55fe1b80c5d3be	Attack=80 Strength=85 Ranged=85 Magic=80 Prayer=77 SONG_OF_THE_ELVES	-
+Completing the Fortis Colosseum (Wave 1)	14997895	f3c8e70e53cd5ebe2319562c	ac9d26d08a57c5d2412e9269	Attack=80 Strength=80 Defence=80 ~Ranged=80 ~Magic=86 Prayer=43 ~Prayer=77 CHILDREN_OF_THE_SUN	-
+Completing the Fortis Colosseum (Wave 12)	15317627	7d52ff0b4ced407ab3a14d45	1cb6f884a49245a30cbaf73b	~Attack=95 ~Strength=95 ~Defence=90 ~Hitpoints=95 ~Ranged=90 Magic=94 ~Prayer=77 CHILDREN_OF_THE_SUN	-
+Completing The Gauntlet	15339750	a4ac0419a45fa2891b727a75	5d7393acfb55fe1b80c5d3be	Attack=80 Strength=85 Ranged=85 Magic=80 Prayer=77 SONG_OF_THE_ELVES	-
+Cooking plain pizzas	14720686	f948e1d08813ca082f1668ae	35b495f660a06f980fd9404a	Cooking=35 ~Cooking=68	-
+Cooking raw anglerfish	15317773	100c62ac70881a68d5ea7b32	b0a10749ea36987815f99fe0	Cooking=84 ~Cooking=99	-
+Cooking raw chicken	14246139	2101902d79005b1413d5b911	4f71022265f0cde21792fc27	Cooking=1 ~Cooking=20	-
+Cooking raw dark crabs	14246140	c158059c1bdf0445398f6e08	d297874dda518fb4a1d319f2	Cooking=90 ~Cooking=99	-
+Cooking raw karambwan	15075253	2f8b0d731d0655f725d7d12b	3ce49cc00e40068b0049baf9	Cooking=30 ~Cooking=90 TAI_BWO_WANNAI_TRIO	-
+Cooking raw marlin	15132344	e1845dd8fba97491978ca8ef	f557b6ce3114a1dd10cfd470	Cooking=99	-
+Cooking raw moonlight antelope	15009321	8262bd6f41c05e2da1d957b7	72d77de650408d20c6c07d22	Cooking=92 ~Cooking=99	Requires 50 completed hunter rumours.
+Cooking raw sharks	14534416	9a3f415ad2821518e5218360	cd49192d9216e2c69f4b3243	Cooking=80 ~Cooking=89 FAMILY_CREST KOUREND_EASY	-
+Cooking raw yellowfin	15113007	5b52da497e3e8b094fe24931	29a2435d2033e3a5b0bc2747	Cooking=79 ~Cooking=99	-
+Crafting aether runes	15317779	4078da7a2edff103a8ec5218	6bf7645fe3173346caf08b0f	Runecraft=90 Magic=82 Construction=80 ~Runecraft=99 ~Firemaking=75 ~Agility=66 ~Crafting=99 LOST_CITY LUNAR_DIPLOMACY	-
+Crafting aether runes using scarred extract	15368278	c4b7df6ceb00d167b3376e8c	11d092a19f173b7ec76928c7	Runecraft=90 Magic=82 ~Runecraft=99 ~Firemaking=75 ~Agility=66 ~Construction=80 LOST_CITY LUNAR_DIPLOMACY *DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Crafting air runes (high level)	15312596	23d888ff3ac1dbcc28424fd6	3b1a6bbdded16729eec6af99	Runecraft=1 ~Runecraft=99 ~Firemaking=75 ~Crafting=99	-
+Crafting ascension bolts	15431758	25e9329aba0f706e39d1c949	68ba43be46f7e4ceb3a4facd	Fletching=86	-
+Crafting astral runes	15416475	be27e2e683a9053b9ece7cde	ec07d43a298a9c8af609b171	Runecraft=40 ~Runecraft=85 ~Firemaking=75 ~Magic=69 LUNAR_DIPLOMACY	-
+Crafting blood runes	15429590	c8af52928c2489174c7b0c46	c8cf1caa6224276c89549e0d	Runecraft=77 ~Firemaking=62 SINS_OF_THE_FATHER	-
+Crafting blood runes at Arceuus (max)	15394990	88f4d1c50dea44776e2954b4	4bedc4d6f5c0f156e5a64ab6	Runecraft=77 Firemaking=62 Mining=38 Crafting=38 ~Agility=73 ~KOUREND_ELITE	-
+Crafting blood runes at Arceuus (minimal requirements)	15350170	88f4d1c50dea44776e2954b4	4bedc4d6f5c0f156e5a64ab6	Runecraft=77 Firemaking=62 Mining=38 Crafting=38 ~Agility=73	-
+Crafting blood runes at Arceuus (no diary)	15350172	88f4d1c50dea44776e2954b4	4bedc4d6f5c0f156e5a64ab6	Runecraft=77 Firemaking=62 Mining=38 Crafting=38 ~Agility=73	-
+Crafting blood runes through the Abyss	15370854	8e9de085656f943f8f6a3278	1b0d301640d779e3eb06442d	Runecraft=77 ~Firemaking=62 SINS_OF_THE_FATHER ENTER_THE_ABYSS	-
+Crafting chaos runes through the Abyss	15312588	2fc5b7db2ce62408c5bdab47	3f2237326804c34722da751a	Runecraft=35 ~Runecraft=85 ENTER_THE_ABYSS HEROES_QUEST LOST_CITY	-
+Crafting clockwork (teleport method)	14914117	1ed9bb45922f140f8da46e4e	dd4bb3c7766aadc66317d779	Crafting=8 Construction=25 Magic=45	Check the house workshop and crafting table.
+Crafting cosmic runes	15312593	24a8e211400b5a5c12c86d54	92800da8b4af73bc0274b97a	Runecraft=27 ~Runecraft=85 ~Firemaking=75 ~Agility=66 ~Magic=67 ~Crafting=75|Construction=80 LOST_CITY	Check the Slayer reward unlock.
+Crafting cosmic runes through the Abyss	15312576	985cb7cca7577a5256ccceb7	ff1d9ef2572a99d9f475cd13	Runecraft=27 ~Runecraft=85 ~Firemaking=75 ENTER_THE_ABYSS HEROES_QUEST LOST_CITY	-
+Crafting death runes through the Abyss	15312552	8dea2e0395cb43d262abfad8	98d80d082ea4bdac5d3a9c65	Runecraft=65 ~Runecraft=99 ~Firemaking=75 ENTER_THE_ABYSS MOURNINGS_END_PART_II	-
+Crafting diamond ascension bolts	15386085	25e9329aba0f706e39d1c949	68ba43be46f7e4ceb3a4facd	Fletching=86	-
+Crafting diamond jewellery	15384609	b116667bcd446db5a2e74afe	cfde8ce7494d7217c9d62f15	Crafting=56	-
+Crafting double astral runes (Teleport to Boat)	15423966	bf027552b085d005555133d9	ac86a18ae38b52d283177d68	Runecraft=82 Sailing=75 Construction=69 ~Runecraft=85 ~Firemaking=90 LUNAR_DIPLOMACY	-
+Crafting double law runes through the Abyss	15403515	eb6284ccda1e7938a2fdb552	b140c487d129252407fe2cad	Runecraft=95 ~Firemaking=75 ENTER_THE_ABYSS HEROES_QUEST	-
+Crafting double nature runes (Achievement Diary Cape teleport)	15423141	d61dec606deb28c3b19a6cc5	6f6ad32c80a387cf83e89a19	Runecraft=91 Firemaking=90	Requires the achievement diary cape.
+Crafting dragonstone jewellery	15355881	b116667bcd446db5a2e74afe	03b21c6b7f8818789101f732	Crafting=74	-
+Crafting drift nets	15239351	994341445b913da279af7cfa	9caceeff26527deeaceca3c5	Crafting=26 ~Construction=29	-
+Crafting emerald bracelets	15356033	7874e93da4569783625b7add	41c13045d742400aa00223b2	Crafting=30	-
+Crafting emerald jewellery	15356038	b116667bcd446db5a2e74afe	6c781a1bedf859e9a79dec89	Crafting=29	-
+Crafting gold bracelets	15260363	31382b7b354abc64865f951a	c957f63837287a79b3c5bdc7	Crafting=7	-
+Crafting gold jewellery	15369896	b116667bcd446db5a2e74afe	afc538f963cbdca4ff75614a	Crafting=8	-
+Crafting jade jewellery	15355879	b116667bcd446db5a2e74afe	22186564e85d7f412c9be088	Crafting=34	-
+Crafting law runes through the Abyss	15403514	ae5ad55fae04c9c028c65253	d5eee4b142bd1a46a5982b08	Runecraft=54 ~Firemaking=75 ENTER_THE_ABYSS HEROES_QUEST	-
+Crafting limestone bricks	14478583	5ac31fabf7e8a20316ba8090	2ab7c8a64dab99910108a67e	Crafting=12	-
+Crafting mist runes	15312570	ecf16e00a4ad2599b1077898	209fdbbf3b8c23ed7b266069	Runecraft=6 Magic=82 ~Runecraft=85 ~Firemaking=75 ~Construction=70 ~Agility=60 LUNAR_DIPLOMACY ENTER_THE_ABYSS	-
+Crafting mixed hide legs from scratch (self hunted fur)	15413470	7b02941e960156e03c579bc6	982d6b8cd8998f8fc6d71ab9	Crafting=71 Hunter=57 ~Hunter=60 CHILDREN_OF_THE_SUN	-
+Crafting mud runes	15316008	f3f93caaac0e731b3ec67399	194a4b616718f27a3a57e08f	Runecraft=13 Magic=82 ~Runecraft=85 ~Firemaking=75 ~Construction=70 ~Agility=60 LUNAR_DIPLOMACY ENTER_THE_ABYSS	-
+Crafting nature runes through the Abyss	14946561	d926952b020fa07a4fae61ca	d14438538cab73e68948cdb4	Runecraft=44 ~Runecraft=91 ENTER_THE_ABYSS	-
+Crafting opal jewellery	15355880	b116667bcd446db5a2e74afe	772b49d2f13a3440f60c88f3	Crafting=16	-
+Crafting ruby bracelets	15356031	920c1ed416b4e24620edb9e7	4f70f67f631c130479700a1c	Crafting=42	-
+Crafting ruby jewellery	15414740	b116667bcd446db5a2e74afe	02ca7245e64c03c9bd6bb2fb	Crafting=50	-
+Crafting runes at Ourania Altar	14997902	5becda0a7692e6d51d1f09f1	1b09db22f06b8687685fc416	Runecraft=70 Magic=71 ~Agility=75 LUNAR_DIPLOMACY	-
+Crafting sapphire bracelets	15356030	a88750b48d9648e6b161d54f	6770fe49181d2344d35bf2a9	Crafting=23	-
+Crafting sapphire jewellery	15356034	b116667bcd446db5a2e74afe	6bda05b7479f0dd6664ea18f	Crafting=22	-
+Crafting soul runes	15386346	99153f131faea818a10311f3	c92b74445fbf3de3e1c28100	Runecraft=90 Mining=38 Crafting=38 ENTER_THE_ABYSS	Verify the redirected Abyss rift.
+Crafting steam runes	15312566	d78fabd0be75710eb678a012	f4ec7e31f4d4d8ce43097818	Runecraft=19 Magic=82 ~Runecraft=85 ~Firemaking=75 ~Construction=70 ~Agility=60 LUNAR_DIPLOMACY ENTER_THE_ABYSS	-
+Crafting sunfire runes	15316550	7025f4471dc73eff05e3c21c	83f09540c16898a41a109576	~Runecraft=98 ~Firemaking=75 CHILDREN_OF_THE_SUN *DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Crafting topaz jewellery	15355878	b116667bcd446db5a2e74afe	772b49d2f13a3440f60c88f3	Crafting=16	-
+Crafting wrath runes	15392812	c1335146611174b449e912ba	c196394ed076583231df1109	Runecraft=95 DRAGON_SLAYER_II	-
+Creating Ardougne teleport tablets	14968126	909e21196784db00def671ce	52798a3a4d6c41c27b365ae8	Magic=51 ~Construction=57 PLAGUE_CITY	Check lectern access.
+Creating Barrows teleport tablets	15300090	7e6def1c2aa82ea10287c929	d7e214c91be0782915798029	Magic=83 Mining=38 Crafting=38 CLIENT_OF_KOUREND|A_KINGDOM_DIVIDED	-
+Creating bones to peaches tablets	14975037	226fa627c9b3e498e5f662c7	2cc1851a7cd3c9334d55d0d3	Magic=60 Attack=30 ~Construction=67	Verify Bones to Peaches and lectern access.
+Creating Camelot teleport tablets	14968120	6aa8a6e4e8f379d0927520cc	62e17ab4fece91b6a5146775	Magic=45 ~Construction=57	Check lectern access.
+Creating crystal keys	15392906	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Creating eternal glories	15286760	11d81bd4a57fbb5fefca8b23	e3b0c44298fc1c149afbf4c8	HEROES_QUEST WILDERNESS_ELITE	-
+Creating forester's rations	14887453	a377214d1d4c45370417df02	037af92f9fe414a905153d8a	Cooking=35 Woodcutting=35	-
+Creating teleport tablets at Lectern (Lunar)	15345928	f96851ec5bd30ee7c63980be	cefc4263a7db44f340f4e811	Magic=69 ~Magic=89 LUNAR_DIPLOMACY	-
+Creating teleport to house tablets	14968128	45d042c87d6f10e0a7f1c75b	8a0b5f72ac158c69cd7ca036	Magic=40 ~Construction=67	Check lectern access.
+Creating Varrock teleport tablets	14968125	384118e93cf007640ad1dbb9	c0012ad988e60845d74f5a64	Magic=25 ~Construction=40	Check lectern access.
+Crushing bird nests	14828343	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Cutting camphor logs	15214968	6a7b1081abbf8e1652ca3fe2	a5ba44519f3909adebb943e9	Woodcutting=66 *TROUBLED_TORTUGANS ~THE_RED_REEF	-
+Cutting diamond bolt tips	15399556	65a21cc9c4e75451a17e7494	9628045723bf28f02ff22594	Fletching=65	-
+Cutting magic logs	14925888	1c3ea7986dbdc8e9b4a76366	23f85e5077c6eca1c88c160e	Woodcutting=75 ~Woodcutting=90	-
+Cutting oak logs	14917558	d2789e7c26fb8e515f3dcb99	cd6caa65e8623ec9c23c409d	Woodcutting=15 ~Woodcutting=60	-
+Cutting raw marlin	15248580	a8a5bf13ce9708a1d10e2e01	51d914aac4d86b23bc8619b7	Cooking=90 ~Cooking=99	Verify the sailing and processing setup.
+Cutting raw yellowfin	15132992	0723e79740e90a31cd638805	51d914aac4d86b23bc8619b7	Cooking=1 ~Cooking=99	Verify the sailing and processing setup.
+Cutting redwood logs	15152854	378e38ae4bf7739dbf79bd99	9420eb78b732e28101f0ebd2	Woodcutting=90	-
+Cutting ruby bolt tips	15399589	f401c1032cc4fea39af76b24	cdd96b7069c06a625a85a452	Fletching=63	-
+Cutting yew logs	15222360	5204970b4b6defdbd434c00e	0c74f27f3168e9c93b8ab849	Woodcutting=60 ~Woodcutting=61	-
+Cutting yew logs (free-to-play)	14925409	4dd4fcc0e41dfa305031f611	0c74f27f3168e9c93b8ab849	Woodcutting=60	-
+Deep sea trawling for bluefin	15404084	dd0f8c3e3f5f4abdc9e66e17	cb25906d60d1cc918cd83a3f	Sailing=84 Fishing=87 Construction=59 PANDEMONIUM	Check crew, boat and trawling equipment.
+Deep sea trawling for halibut	15356105	410dafad797823543209ce5d	448a6727dff67438ac6323ab	Sailing=84 Fishing=83 Construction=73 PANDEMONIUM	Check crew, boat and trawling equipment.
+Deep sea trawling for marlin	15422473	a5d48a38147d0279203943b2	a6b0937fce73f81a6d742a5a	Sailing=78 Fishing=91 Construction=72 ~Sailing=92 ~Construction=84 PANDEMONIUM	Check crew, boat and trawling equipment.
+Deep sea trawling for yellowfin	15356104	69af4b03ad7443e4c80af617	f0bf3b78afbad05c8bf29472	Fishing=79 Construction=72 PANDEMONIUM	Check crew, boat and trawling equipment.
+Degriming grimy avantoe	14904924	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy cadantine	14904922	2cb4a0a8076680108d57c729	2a2a6e0292dbea62429c129c	Herblore=65 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy dwarf weed	14904925	54cf59ceb10e16885cf5f9cc	35a45e5e244e9e5bf8fb2bc3	Herblore=70 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy guam leaf	14614957	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy harralander	14904928	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy irit leaf	14904917	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy kwuarm	14904919	b5de41c76c9739198c935162	6f00ea83671b05e4faac20b5	Herblore=54 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy lantadyme	14904927	c126fb96e2e27ecc48de2c26	97513e8fc59c5cf8806e896a	Herblore=67 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy marrentill	14904918	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy ranarr weed	15398209	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy snapdragon	14904920	4a735209c1c70cce72342d1b	fcb24106e09b0f88cac8a0cb	Herblore=59 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy tarromin	14904921	f1ccd522d95285fc475f013c	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy toadflax	14997523	92f66d673794a663ccd7d308	842e72594dbf14ef8f2cdb89	Herblore=50 Magic=70 A_KINGDOM_DIVIDED	-
+Degriming grimy torstol	14904926	66f187d7d26a1b1299bf0fbe	eb8cb3040d283181c9b14ef7	Herblore=75 Magic=70 A_KINGDOM_DIVIDED	-
+Delivering food in Gnome Restaurant	15394223	c020486efb532856e70985e5	8e73b0450840d3f7173d6139	Cooking=42 Magic=61 TROLL_ROMANCE EADGARS_RUSE FISHING_CONTEST THE_GRAND_TREE THE_GIANT_DWARF	-
+Dismantling bracelets of ethereum	14918242	29c61d68d636b30e65899e1d	e3b0c44298fc1c149afbf4c8	-	-
+Enchanting diamond ascension bolts	15416293	4ea85375c605302559357b1f	cf293f5c9e3b3be6d77967d4	Magic=57	-
+Enchanting diamond necklaces	14355709	4ea85375c605302559357b1f	cf293f5c9e3b3be6d77967d4	Magic=57	-
+Enchanting dragonstone jewellery	15029260	bd1901662d9a812288c6bb50	4286e13e1ac37f32b4c66132	Magic=68	-
+Enchanting jade amulets	14501159	261500b4672a64ad74b63554	b8c2e67dda474fae6cb4f02a	Magic=27	-
+Enchanting sapphire rings	15431525	4c559bfab2b9ce935e7fb485	58e0be49f5b35e4bf0d32424	Magic=7	-
+Enchanting topaz jewellery	14979331	31a0db3a5e35cb0519651c3b	27115d6e14c98cc7d2947f61	Magic=49	-
+Exchanging mole parts	15167872	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Farming avantoe	15315463	14e3627bbc8c0e1e5e001dcd	50af9655b9dd97aac4cbe5fc	Farming=50 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming cadantine	15315469	b36c788af7719f39ee000289	575e23372cd62c1e02042a29	Farming=67 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming cotton bolls	15332871	d6e377551cef8c0f5b904f73	6624fe17a22c752b5b3e3c63	Farming=71 ~Farming=80	-
+Farming dwarf weed	15315464	fb7790b7c48f11a149bd6994	71fd88849c876116eccde74e	Farming=79 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming hemp	15295856	4a9bf867e8a1d8d35e7778a2	75636525b730dde6452f4558	Farming=37 ~Farming=75	-
+Farming huasca	15315475	8ec9e18d7aa261c535ab5e60	f097bc94125daa29dbc069dd	Farming=65 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming irit leaves	15315466	c6225398a04ed8491f6038c1	2379d81c5e469e1bb900775f	Farming=44 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming jute fibre	15114442	b80ef48752558b9582e7e8ff	4daae7c8151e1eae90adece3	Farming=13 ~Farming=80	-
+Farming kwuarm	15315465	e3cdf6fcc6188b6771900d63	f389d0b3dc2f4a0f64b19a32	Farming=56 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming lantadyme	15315467	67fd28c8aef03d2ffe6a71e9	ef4bd32bfa669e714c0d569f	Farming=73 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming ranarr weed	15315460	f4bfb3fbb5661c84fd24fc6e	cd5126a6d6bb91867d2a1e91	Farming=32 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming snapdragon	15315462	7ef37d6e94a3557b569b96ef	bfc4de6190658305d0de3b7c	Farming=62 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming toadflax	15315461	e92fbd6ab9eb4cb6d3d70f39	b66fe68aa62dda3975cdebad	Farming=38 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming torstol	15315468	23fa722a4c282ff43cf27f70	23a769d4ac42eff877e977d9	Farming=85 Magic=61 ~Agility=47 GHOSTS_AHOY MY_ARMS_BIG_ADVENTURE FAIRYTALE_I__GROWING_PAINS	-
+Farming Yanillian hops	15100723	7b872d235bad0bcd94a1833a	895cce36f6934552b77df37b	Farming=16 ~Farming=80	-
+Filling baskets with apples	15422972	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Filling baskets with bananas	15422967	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Filling baskets with oranges	15422971	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Filling baskets with tomatoes	15422975	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Filling buckets with water	14542342	2ad82605cdeebab1b00a789e	4286e13e1ac37f32b4c66132	Magic=68 DREAM_MENTOR	-
+Filling bullseye lantern (empty)	14691258	d7cb4cb43eb70407ca32d9a3	e3b0c44298fc1c149afbf4c8	-	Check house location in Rimmington.
+Filling water containers	14207581	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Filling water containers (Hosidius kitchen)	14712696	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Firecycling	15376181	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Fletching flighted ogre arrows	15014848	8c8482bd82b093eef46177ac	98fc5d457c1517c575cc2678	Fletching=5 +BIG_CHOMPY_BIRD_HUNTING	-
+Fletching gem-tipped dragon bolts	15014778	58b2cfa1f251b7560a275bcd	92e7b7e4d4d9a123547a5761	Fletching=84	-
+Fletching headless arrows	15014854	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Fletching moonlight antler bolts	15131902	562eb8675e2557a7c9b55573	f8b779aa723e2c1269cd32e3	Fletching=72	-
+Fletching ogre arrow shafts	15427799	ce0727b0d77bab23bb3ee2bc	98fc5d457c1517c575cc2678	Fletching=5 ZOGRE_FLESH_EATERS	-
+Fletching ruby bolts	14381217	f401c1032cc4fea39af76b24	cdd96b7069c06a625a85a452	Fletching=63	-
+Fletching sunlight antler bolts	15017506	2a5600831c5a4d16855ac6db	62b328f4d0d972fc36d6de3c	Fletching=62	-
+Fletching unstrung maple longbows	14355694	40bd16c3a271c353a5750793	58c1efc6a2dd71f7ec7f6603	Fletching=55	-
+Fletching unstrung yew longbows	14509403	158dbc9cb705b1899d2aa0d6	f0b68955da8d2f3e7eb742d4	Fletching=70	-
+Forging Giant swords	15073079	7610158601d1efe9276dbb8d	7a72bcda9dc948ffa22bcf4a	Smithing=30 SLEEPING_GIANTS	-
+Grinding chocolate bars	14608518	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Grinding goat horns	15282719	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Grinding unicorn horns	14148537	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Growing coral	15371617	151be6b448503f91e8d8f30e	6fa703a8bb7b2e9f4ce91694	Farming=28 TROUBLED_TORTUGANS	-
+Growing magic saplings	15142056	147f43f2d9a8d7147dd48f6c	e28f064e65a30e3cbaf9fcd2	Farming=75 Magic=68 Combat=85 DREAM_MENTOR	-
+Growing palm saplings	14983523	092a308b8559f2fa0c05c718	46a40815ef0ea77a2a029799	Farming=68 Magic=68 Combat=85 DREAM_MENTOR	-
+Guardians of the Rift	15279825	3623735482f74003976b8d60	b821ff654b5c331bc0d603b9	Runecraft=27 ~Runecraft=77 TEMPLE_OF_THE_EYE	-
+Hallowed Sepulchre (Floor 3)	15314064	b2f90db2f1d858768825c494	f1bc27d6ab15367c30e9379a	Agility=72 Thieving=66 Prayer=54 Ranged=62 SINS_OF_THE_FATHER	-
+Hallowed Sepulchre (Floor 4)	15293618	aa0f6d71ef62c39a1853e923	45d3944f303f374521f21447	Agility=77 Thieving=66 Prayer=54 Construction=56 Ranged=62 SINS_OF_THE_FATHER	-
+Hallowed Sepulchre (Floor 5)	15303955	7b1440d117f413f529c6d13f	37cebe3fcd53dba9c227789e	Agility=87 Thieving=66 Prayer=54 Construction=56 Ranged=62 SINS_OF_THE_FATHER	-
+High alching profitable free-to-play items	15429055	5db6211c4843c6c156f2efd6	8669f7fdf780cee43260d4b9	Magic=55	-
+Humidifying clay	15141922	2ad82605cdeebab1b00a789e	4286e13e1ac37f32b4c66132	Magic=68 DREAM_MENTOR	-
+Hunting black chinchompas	15410535	3faf5ea75ca60ffd43e1471c	558980caebbd7851901fb4c2	Hunter=80 Prayer=43 Defence=70 EAGLES_PEAK	-
+Hunting carnivorous chinchompas	15312580	414cce558552ed07cb279fd9	bc7fc17714abfba7f53d2579	Hunter=63 ~Hunter=80 EAGLES_PEAK	-
+Hunting chinchompas	14436667	e81d095e1b15ebefec0cdff1	c2d95e3c77593d3feb29c5f2	Hunter=53 EAGLES_PEAK	-
+Hunting herbiboars	15343765	19390401fc4384f123e66377	7a5972fff1be8f62baa37d0c	Hunter=80 Herblore=31 Agility=60 BONE_VOYAGE	-
+Hunting implings	15399237	752dc9a7c93949d94e89247a	e46c7e0868db60e6af670798	Hunter=83 LOST_CITY	-
+Hunting moonlight antelopes	15317024	a2fc375741355da005146ad1	32331cec39ee5bba665b11f8	Hunter=91 Fletching=72 CHILDREN_OF_THE_SUN	-
+Hunting pyre foxes	15358591	abaf16c5755756787d91fada	fc0eeb55681aa3491e34360e	Hunter=57 CHILDREN_OF_THE_SUN	-
+Hunting sunlight antelopes	15159979	e7626fc99ea644aa30cf9c59	d57e05f5d3cf97556b704bc4	Hunter=72 Fletching=62 CHILDREN_OF_THE_SUN	-
+Killing adamant dragons	15016864	7720bace2af8a67afbfe059b	1669acef65ff32bec4306930	~Hitpoints=90 ~Attack=90 ~Strength=90 ~Defence=90 ~Magic=75 ~Prayer=75 DRAGON_SLAYER_II	-
+Killing Amoxliatl	15306996	03a11fb153987c516f00e81b	a2381b59118eeac5482fe31e	Slayer=48 Attack=60 Strength=60 Prayer=37 THE_HEART_OF_DARKNESS	-
+Killing ankou	15266172	e339aa0ac1a22f505c0fa3ff	48195795b8879919c9bf3530	~Attack=60 ~Strength=60 ~Defence=60	-
+Killing ankou (free-to-play)	15266182	2827db2f9bd40cc2ded2d005	49499e75616b4e7d2a7db0e1	~Combat=60 Attack=60|Magic=60|Ranged=60 Strength=60|Magic=60|Ranged=60 Defence=60|Magic=60|Ranged=60 ~Prayer=43|Magic=60|Ranged=60	-
+Killing Araxxor	15427578	f1ad60fdb40c97eaa5552ef0	acc79394292862f97dc7a7da	Slayer=92 ~Attack=80 ~Strength=90 ~Ranged=86 ~Magic=80 ~Prayer=70 ~Smithing=72 ~Crafting=86 PRIEST_IN_PERIL	Requires an araxyte Slayer task.
+Killing araxytes (off-task)	15420233	3822ac003f91786bc3a94e9f	118f76f2507383d0ce454a5e	Slayer=92 Ranged=80 Magic=55 Prayer=43 ~Prayer=74 PRIEST_IN_PERIL DWARF_CANNON	-
+Killing Artio	15309938	0bf40b724ff0bb2ec5f2e289	c6fb86250d4f392c257e77d3	~Hitpoints=60 ~Ranged=75 Magic=70 ~Magic=79 Prayer=43	Check Wilderness diary or task access.
+Killing aviansie	14957869	1afb266968b300ee83a21f2d	a2233fdebafd96510556842b	Strength=60|Agility=60 Ranged=70 ~Ranged=80 ~Defence=70 *TROLL_STRONGHOLD FREMENNIK_HARD	-
+Killing basilisk knights (Slayer)	14995594	dbba17b87e6037e7b47179b6	07237f9069a1929a11c15965	Slayer=60 ~Hitpoints=80 ~Attack=80 ~Strength=80 ~Defence=80 ~Ranged=80 ~Magic=55 ~Prayer=37 THE_FREMENNIK_EXILES	Check the current Slayer assignment.
+Killing bears	14378144	8788e0d949028d3f2524d0d9	b14848b680ad196061e706d2	~Combat=30	-
+Killing black dragons	15421024	f19eb39f1348dcbaf9be204d	585b80d2b06e414762628c9b	~Ranged=80 ~Defence=70	-
+Killing black unicorns	15003305	7b30ed0ad9f51250e8a510b6	b895cc5424fb4f4d98def80d	~Combat=40 ~Prayer=25	-
+Killing Blood Moon	15347452	dfd4c3f85c26ce2fe2335cac	e021b065bdc73aa6faba86a0	Attack=75 Strength=75 Defence=75 ~Prayer=70 Hunter=20 Cooking=30 Herblore=38 PERILOUS_MOONS	-
+Killing blue dragons	14950677	ebbc30e8478a195ca7d67484	acf10dfe3b571674211212ac	~Combat=90|Ranged=70|Magic=47 ~Agility=70	-
+Killing brine rats	15056725	611e5afdd6695038b7e50277	fbb9626730852631e5127edc	Slayer=47 ~Attack=60 ~Strength=60 ~Defence=60 ~Cooking=45 *FAIRYTALE_II__CURE_A_QUEEN OLAFS_QUEST	-
+Killing brutal black dragons	15406774	35696e3208140d2b6dd9e820	4bb08cb643b36d182978e1fc	Slayer=77 Prayer=37 Construction=45 ~Ranged=85	-
+Killing brutal green dragons	14984593	d548276c56bbe5aca200853c	45bc730481264ba522d4fc4f	~Ranged=70 Prayer=37	Verify Barbarian Firemaking progress.
+Killing brutal red dragons	15300897	8c7df053dcd6d776535c9967	ad604727bdb788572a4173f9	~Ranged=80 Prayer=37	-
+Killing Bryophyta (free-to-play)	15392180	194bf820279e85f25b7154c3	9a6342f7db575b29dace36f8	Attack=50 Strength=50 Defence=50 Prayer=43 Woodcutting=57	-
+Killing Callisto	15309939	71bd27710896dc90c55917e4	c51c06923885ccb09647d888	Combat=90 Hitpoints=60 Ranged=70 Defence=70 ~Combat=95 ~Hitpoints=90 ~Ranged=90 ~Magic=94 ~Defence=90	-
+Killing Calvar'ion	15309946	3c6840afdc73afa6f0dc8688	2dd9a9bc85a5203a52a30fe3	Prayer=43	The guide assumes high melee stats. Hard Wilderness diary or the corresponding boss task required.
+Killing cave horrors	15262700	1ac4405b46cd3f1d2c7db121	a6be51fc8c0003329dc2912d	Slayer=58 ~Magic=70|Attack=70|Ranged=50 ~Defence=70 CABIN_FEVER	-
+Killing Cerberus	15310524	2c8ef5d992a85ec4e7c30753	824dbc5c0dfe4dca21c49486	Slayer=91 ~Attack=85 ~Strength=85 ~Defence=85 ~Prayer=70	Requires a hellhound Slayer task.
+Killing chaos druids	14479139	7b30ed0ad9f51250e8a510b6	b895cc5424fb4f4d98def80d	~Combat=40 ~Prayer=25	-
+Killing chaos dwarves	15230438	f7eacff8508a7c64829df08c	dabeb87862881426f2527d1f	~Combat=60	-
+Killing Chaos Elemental	15117328	2cb4574c40aa5c56d796bd4c	ffe92189ef405da7fea1ff4f	~Hitpoints=60 ~Ranged=75 Prayer=43	-
+Killing Commander Zilyana	15278903	1c2ffb6f57d4188d8477c2db	c6e932d4c530e2b7ddd16dc8	Agility=70 Defence=80 Prayer=44 ~Combat=100 ~Ranged=80 ~Defence=90 ~Hitpoints=70 ~Prayer=74 *TROLL_STRONGHOLD	-
+Killing cows and tanning cowhide	15235891	2c9a41f68b92e7ae5f2366bd	761182382543ab417e7cd181	~Combat=20	-
+Killing Dagannoth Kings (Rex only)	15316840	b4f883b718aa4eb2801cb98e	43350b6eb8921d78be1d9ae7	Magic=50 ~Defence=40 ~Prayer=43 ~Agility=85 THE_FREMENNIK_TRIALS	-
+Killing Dagannoth Kings (Solo tribrid)	15419171	01f9fcdb5accef9611deae67	7c32a71b30146d09735c4fbd	~Attack=85 ~Strength=85 ~Hitpoints=85 Ranged=85 Magic=85 ~Defence=70 ~Prayer=74 ~Agility=85 THE_FREMENNIK_TRIALS	-
+Killing demonic gorillas	15160575	5b11d7fbfa8e36a72c26ce45	d8daef43f98ba6ccf211fb74	Attack=80 Strength=85 Defence=80 Hitpoints=80 Ranged=85 Magic=70 Prayer=70 Slayer=69 MONKEY_MADNESS_II	-
+Killing disciples of Iban	14484358	a4b4d725d61a25e3d06f2c67	e2c16ef4ef7615aaae875e26	~Hitpoints=50 ~Agility=60 *UNDERGROUND_PASS	-
+Killing Drakes	15317932	af73f3409ec43b6481420d76	eae7d1c2347ee1bbb8b810ab	Slayer=84 ~Ranged=70 ~Magic=55 ~Prayer=74 PRIEST_IN_PERIL *FAIRYTALE_II__CURE_A_QUEEN	-
+Killing Duke Sucellus	15357359	4d884f6800ccfce387651d07	ef9f2a85fd0aec8bc14ac9d9	Strength=90 Attack=90 Defence=90 ~Prayer=70 DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Killing elemental wizards	14909026	622219a4a91430a4da33e0d5	f1836f24cff2d74a5c64988b	~Combat=31 ~Ranged=30	-
+Killing ents	14693626	989594d10aecbfe9e9e1878e	34086fb1747fae8f8e736003	~Attack=60|Ranged=60 ~Strength=60|Ranged=60 ~Defence=40 Prayer=25 ~Prayer=43 Woodcutting=75 WILDERNESS_MEDIUM	-
+Killing Feral Vampyres	14408429	7d381896fadcf1a029cbdc4a	d8a6fd00d3281045b57746f2	~Combat=75 *IN_AID_OF_THE_MYREQUE	-
+Killing fever spiders	15271224	21dad3bd1ae4b918e56c581c	bc31dd746a61af36a9922243	Attack=60 Strength=60 Magic=55 Slayer=42 *RUM_DEAL	-
+Killing fiyr shades	14246244	c570cf327b5ecd1fe3780724	527531c8ab39a9329b096979	Firemaking=65 ~Attack=80 ~Strength=80 ~Defence=80 SHADES_OF_MORTTON MORYTANIA_HARD IN_AID_OF_THE_MYREQUE	-
+Killing Frost dragons (off-task)	15396164	8c912710c846140882d69dd7	202cf1b16c5bd62d8668e69d	Sailing=87 ~Magic=75|Attack=90 ~Magic=75|Strength=90 ~Prayer=43 PANDEMONIUM	-
+Killing Frost dragons (on-task)	15229162	0494ce1987f5284d8cab2fe6	4b17387261f2e4fecee5d5a9	Sailing=87 ~Magic=75|Attack=80 ~Magic=75|Strength=80 ~Prayer=43 PANDEMONIUM	Requires a frost dragon task.
+Killing frost naguas	15410884	96be2bf3bd8f72d42b0fbd35	70f7671cc6f04fd1b9653eca	Slayer=48 Attack=55 Strength=60 Prayer=37 Hunter=75 ~Attack=70 ~Strength=75 ~Prayer=70 ~Hunter=85 *THE_HEART_OF_DARKNESS	-
+Killing gargoyles	15346702	15c28037abb24f7030ab94b2	b26e75e8181ada6bd467a78c	Slayer=75 ~Attack=85 ~Strength=85 ~Defence=85 Magic=55 PRIEST_IN_PERIL	-
+Killing General Graardor	15216034	78cc4b13f53446d8bcd5215b	2d382d9ce320657b3c28d042	Strength=70 Prayer=43 ~Attack=80 ~Strength=80 ~Defence=80 ~Magic=75 ~Prayer=70 *TROLL_STRONGHOLD	-
+Killing green dragons	15107546	c6caa9e8b87c077787094bc2	ace90e008584146e20ca24a3	~Combat=80|Ranged=60 ~Prayer=25	-
+Killing green dragons (Myths Guild)	15429645	ec0e51dcab60c790661037a9	15caeaa3d016f172ad91a366	~Combat=80|Ranged=60 DRAGON_SLAYER_II	-
+Killing hill giants	14931407	38f58be648766810e4922065	6709bc999072b5136ab87d0f	Attack=30 ~Attack=40 Strength=30 ~Strength=40 Defence=30 ~Defence=40	-
+Killing Hueycoatl (Solo)	15313792	95f7c1eb8cfe3eda41786b87	348f9fd702273618a287152b	~Attack=80 ~Strength=90 ~Prayer=70 ~Magic=76 CHILDREN_OF_THE_SUN	-
+Killing hydras	15358694	6528a139063814276979a855	c4df1035049ed301eb4fa850	Attack=90 Strength=90 Defence=90 Prayer=70 Slayer=95	-
+Killing ice troll runts	15021572	794180e0bca34a52e61de6c2	3272bc93f372b42ab1bf419f	~Attack=60|Ranged=60 ~Strength=60|Ranged=60 ~Prayer=43 DWARF_CANNON THE_FREMENNIK_ISLES	-
+Killing imps	14457220	8788e0d949028d3f2524d0d9	b14848b680ad196061e706d2	~Combat=30	-
+Killing Jubsters	15112089	b1ae4f5e66dbeca1b09f2e1b	a2706a605de6b8b11639b06c	~Attack=40 ~Strength=40 ~Defence=40 TOWER_OF_LIFE	-
+Killing K'ril Tsutsaroth	15297839	56f8e2bf8a066e7e8f951f96	d7d27471a79110cd2e42f246	Hitpoints=70 Strength=60|Agility=60 Prayer=43 ~Attack=80 ~Strength=80 ~Defence=90 ~Magic=75 ~Prayer=70 *TROLL_STRONGHOLD	-
+Killing Kourend necromancers	15237105	4d7df0f7e41c17576a71b508	fe3b8e8142ac31c34f593b89	Ranged=75 Prayer=74	-
+Killing Kree'arra	15216035	b9dc41f71bc8a0e8ccdbb17d	c13dde0c0db81499fd75bde3	Ranged=70 ~Ranged=80|Magic=80 ~Prayer=74 Strength=60|Agility=60 *TROLL_STRONGHOLD	-
+Killing kurasks	15384710	ee7cee16394d05b1d16fb9cc	399c60bc9847289f50e38e32	Slayer=70 ~Attack=75 ~Strength=75 ~Defence=75 ~Magic=55 ~Herblore=93	-
+Killing lava dragons	15344541	b0daad374d241ee64593484f	2fbdd5dbb79c7930a7063b01	~Ranged=80 ~Magic=75 ~Defence=70 ~Prayer=43	-
+Killing Lizardman Shamans (Canyon)	15017292	ca6453b7e777bddae65b6c26	79a4e3b9b89a3533f6ba4444	Ranged=75 ~Prayer=70 DWARF_CANNON	-
+Killing Lizardman Shamans (Settlement or Temple)	15019667	cbda2f435b35693ed59e2912	79a4e3b9b89a3533f6ba4444	Ranged=75 ~Prayer=70	-
+Killing mithril dragons	15216959	5e8d3d63a53041e446f916c4	eb96374a4994d3349c72a33e	~Hitpoints=80 ~Attack=80|Ranged=80|Magic=75 ~Strength=80|Ranged=80|Magic=75 Prayer=43 ~Prayer=70	Verify Barbarian Firemaking progress.
+Killing monkeys	14990458	6dfbeb5c8280c6ed6145603b	37ba1abd383df5f7d5271cc8	~Combat=5	-
+Killing Nex (Duo)	15392175	40dcda886632441e5ffaab93	e1a869a3abd1188cf68f4ed3	~Attack=90 ~Strength=95 ~Defence=90 ~Ranged=95 ~Magic=90 ~Prayer=84 THE_FROZEN_DOOR	Check team size and combat setup.
+Killing Nex (Team)	15392176	a9660144af6600539f43ee74	6bdf5e063e4fdcf15ce797f6	~Ranged=90 ~Defence=90 ~Magic=85 ~Prayer=74 THE_FROZEN_DOOR	Check team size and combat setup.
+Killing ogress shamans	14516606	d7a84c85ae5e6228587cc05b	3f3512e7e0a163f63b5258d2	~Ranged=40|Defence=80 ~Ranged=40|Attack=80 ~Ranged=40|Strength=80 ~Ranged=40|Magic=80 THE_CORSAIR_CURSE DRAGON_SLAYER_I	-
+Killing ogress warriors	14868637	30c8be8769f5130c8de7eb70	6b07a58df2aa0d189b5a498d	Ranged=40 ~Ranged=60 +THE_CORSAIR_CURSE	-
+Killing Phantom Muspah (Twisted bow)	15392108	3602ef765e0b677cf57136bf	07cb2ead5deacfcfa2219f2c	~Ranged=90 ~Defence=80 ~Prayer=74 Magic=85 SECRETS_OF_THE_NORTH	-
+Killing Phosani's Nightmare	15319450	64e39e1ad2122509914b75cc	53b0cbb7f5eb284279a7160a	Attack=90 Strength=90 Defence=90 Hitpoints=90 Magic=90 ~Prayer=70 PRIEST_IN_PERIL	-
+Killing red dragons	15088362	66c8319761ba788c5f8fe5a1	7c8356e7e2925f6f66bedb42	Agility=30 Woodcutting=34 ~Ranged=70 ~Defence=40	-
+Killing revenants (Craw's bow)	15418410	4e6ff04752d8b6ebca6ffbb8	5f90af0b703c4789b2f238c7	Defence=45 Ranged=90 Prayer=43 ~WILDERNESS_HARD	-
+Killing revenants (Magic shortbow)	15403524	984d3f6f7df71d8dfab17919	950bc5aa1af65be9c3c2ec42	Defence=45 Ranged=80 Prayer=43 ~WILDERNESS_HARD	-
+Killing rune dragons	15417945	7720bace2af8a67afbfe059b	1669acef65ff32bec4306930	~Hitpoints=90 ~Attack=90 ~Strength=90 ~Defence=90 ~Magic=75 ~Prayer=75 DRAGON_SLAYER_II	-
+Killing Sarachnis	15373750	13c1dcaa41fd35ede14035d7	f95b945c9adf84fbc1d03a9e	~Attack=70 ~Strength=70 ~Defence=70 ~Prayer=70	-
+Killing Scorpia	15016029	13860db4acfdd2c774f52565	723b4fa9b9bc6fc5a82b99e1	~Magic=82 ~Prayer=40	-
+Killing Scurrius	15203462	0abdd6a9c71dd87c0aabacdc	a3b861c18ec16e94ad5bf9a2	Combat=60 Prayer=43	-
+Killing skeletal wyverns	15422017	1619efb0e8813d04d17b60f8	1701419f2c6fd75cf0564a5a	Slayer=72 Prayer=44 ~Ranged=80|Attack=80 ~Ranged=80|Strength=80 ~Ranged=80|Defence=80 ~Prayer=70 ~ELEMENTAL_WORKSHOP_I|ELEMENTAL_WORKSHOP_II	-
+Killing skogres and zogres	14978628	fe5541fbae100a51a75afcb8	efc035119216eb1e7b1dcff9	~Ranged=40|Attack=40 ~Defence=40 ZOGRE_FLESH_EATERS	-
+Killing Spindel	15309912	c33b5e257df3944d604f64b6	77df7242f2ab918779673578	Strength=80 Attack=80 ~Prayer=70	Hard Wilderness diary or the corresponding boss task required.
+Killing spiritual mages	14780624	f0fbc9b2872b2f6a7678ae99	1ec0e2451f2c0d3d9a2d16fe	Slayer=83 ~Attack=70 ~Strength=70 ~Defence=70 ~Agility=70 ~Prayer=43 Strength=60|Agility=60 *TROLL_STRONGHOLD	-
+Killing Spitting Wyvern	15030033	ed701952f45f9e0faf562df2	f1297306757097a88f5a67d0	Slayer=66 ~Attack=80 ~Strength=80 ~Defence=80 ~Prayer=70 BONE_VOYAGE ELEMENTAL_WORKSHOP_I	-
+Killing sulphur naguas	15368188	2857af4893e2405be2d7fa11	505dc601ee6c16cc91c73c32	Attack=60 Strength=60 Prayer=43 ~Prayer=70 ~Herblore=38 ~Hunter=75 *PERILOUS_MOONS	-
+Killing the Abyssal Sire	15392109	9d40ef99a78b630fc89ce1e0	506d43f8b84ccd3b9059f816	Slayer=85 ~Attack=85 ~Strength=85 ~Defence=85 ~Ranged=85 ~Magic=92 ~Prayer=70 ~Construction=84	Requires an abyssal demon task.
+Killing the Alchemical Hydra	15427725	3ace61037f2939e548107f53	bab57eb66721a4b6c5ee6597	Slayer=95 ~Ranged=75 ~Prayer=74 ~Hitpoints=85	Requires a hydra Slayer task.
+Killing the Chaos Fanatic	15318311	576c05e19213ab5cbe48a01f	c0ff4e76742e4b87f2a6f7d2	Ranged=61 Prayer=37	-
+Killing the Corporeal Beast	15313797	5f07afc91ad0ea82ae46c92d	43f34eaca4ecc580a615632f	Prayer=37	The guide assumes high melee stats.
+Killing the Crazy archaeologist	15325357	ea57fe4e6395b360a3c26854	2ef2ab544b0a8a48ecee0ea5	Magic=50 ~Attack=50 ~Magic=75 Prayer=40	-
+Killing the Doom of Mokhaiotl (Delve 1-16)	15318169	78b36840fd0b69b89b223766	238de2bc91151d118eeb26f2	~Ranged=90 ~Defence=70 ~Hitpoints=90 Magic=80 ~Prayer=77 THE_FINAL_DAWN	-
+Killing the Doom of Mokhaiotl (Delve 1-8)	15348782	78b36840fd0b69b89b223766	238de2bc91151d118eeb26f2	~Ranged=90 ~Defence=70 ~Hitpoints=90 Magic=80 ~Prayer=77 THE_FINAL_DAWN	-
+Killing the Giant Mole (Dharok's)	15212699	cc821d9ba790173960ee78a0	012086d3f3c724f79769aa0d	~Attack=70 ~Strength=70 ~Defence=70 ~Prayer=43 Hitpoints=92 FALADOR_HARD	-
+Killing the Giant Mole (Twisted bow)	15212700	98558637f50c8221c0c913a6	3213c608ba4c2bb38d006982	~Ranged=85 ~Prayer=77 FALADOR_HARD	-
+Killing the Grotesque Guardians	15317131	ca08b9eada681adf7bfa27b3	f418f36b4f482c4d9d180c3c	Slayer=75 Combat=90 Prayer=43 ~Prayer=70 ~Defence=70 PRIEST_IN_PERIL	Requires a gargoyle task and roof access.
+Killing the Kalphite Queen	15313798	2f9b825709e75d2a75ef0874	2c8d083e57e3e9b2f01d3804	~Attack=80 ~Strength=80 ~Defence=80 ~Ranged=80 ~Prayer=70 ~Hitpoints=85	-
+Killing the King Black Dragon	15016035	732722446ad8bea22c255a2d	01eddab5b0e261efde942d37	~Attack=80|Ranged=70 ~Strength=80|Ranged=70 ~Defence=80|Ranged=70 ~Hitpoints=70 Prayer=44 ~Prayer=70	-
+Killing the Kraken	15317833	35ad75539aa934a93dc62911	97542864e8a964bf5df9f04c	Slayer=87 ~Magic=85 ~Defence=85 ~Hitpoints=85	Requires a cave kraken task.
+Killing The Leviathan	15417027	8b538b645a28ac95affa8735	aa4d93f18eaeb3206fe90c2d	Ranged=90 Defence=70 ~Prayer=74 DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Killing the Mad Angel	15399837	361f97bf66802af3440a7927	5f1354bb746867de5cabc2a6	~Attack=60 ~Strength=60 ~Prayer=70 ~Magic=76 FALLEN_FROM_GRACE	-
+Killing the Maggot King	15317809	5727b59b8556975058cf7e5e	502070f3530b7372a450587d	~Attack=90 ~Strength=90 Magic=95 ~Prayer=77 ~Crafting=84 THE_BLOOD_MOON_RISES	-
+Killing the Maggot King (Ranged)	15314055	739b81ad7c05131398f76b08	8e10e2b1378b0ee81f6123e8	~Attack=80 ~Strength=85 Ranged=80 ~Prayer=74 ~Crafting=84 THE_BLOOD_MOON_RISES	-
+Killing The Nightmare	15350609	dcd9c6a2d31e16c67c5c9315	ffcdb95d1c8b8b4a6b9f7d88	Attack=85 Strength=85 Defence=85 Magic=85 Hitpoints=85 ~Prayer=70 PRIEST_IN_PERIL	-
+Killing the Thermonuclear smoke devil	15310526	48bb94ebcddbfe9bedcedd85	09edf4a162fa8bb7dd38be96	Slayer=93 Combat=90 Hitpoints=90 Magic=94	Requires a smoke devil task.
+Killing The Whisperer	15299496	b73daed0e3353d9473d4e5e5	b4d43c7be954e8c1dd4148f2	Magic=90 ~Prayer=77 DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Killing Tormented Demons	15413368	bcc1f9c07f889dfdb3b963b1	d7e5228fdeb66a746d5d2e84	Attack=80 Strength=85 Defence=80 Hitpoints=80 Ranged=85|Magic=82 Prayer=74 WHILE_GUTHIX_SLEEPS	-
+Killing unicows	14719153	c1e8298a4083abf75daa5ba1	a2706a605de6b8b11639b06c	~Attack=40 ~Strength=40 ~Defence=40 TOWER_OF_LIFE FAIRYTALE_II__CURE_A_QUEEN	-
+Killing urium shades	15221232	7109f9f6becadffdf6e58a92	18041d780a576337c1ab09c1	Firemaking=80 ~Attack=80 ~Strength=80 ~Defence=80 SHADES_OF_MORTTON MORYTANIA_HARD IN_AID_OF_THE_MYREQUE	-
+Killing Vardorvis	15103554	c85da47d5f8bacbca784d4d0	ef9f2a85fd0aec8bc14ac9d9	Strength=90 Attack=90 Defence=90 ~Prayer=70 DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Killing Venenatis	15309913	242093b8d93bba3494faee2a	77df7242f2ab918779673578	Strength=80 Attack=80 ~Prayer=70	-
+Killing Vet'ion	15309947	15f2fa5e0fed1c1074870160	2dd9a9bc85a5203a52a30fe3	Prayer=43	The guide assumes high melee stats.
+Killing Vorkath (Dragon hunter crossbow)	15355232	ac81f999821cf75dd0fcb3fe	7eea84f7b8bde555064e33f7	~Ranged=90 ~Hitpoints=90 ~Defence=80 ~Prayer=74 DRAGON_SLAYER_II	-
+Killing Vorkath (Dragon hunter lance)	15313802	2e5603337486b564d91755ab	806436ac61f831195f729743	~Attack=90 ~Strength=90 ~Hitpoints=90 ~Defence=85 ~Prayer=70 DRAGON_SLAYER_II	-
+Killing Vorkath (Toxic blowpipe)	15313803	659ef01f062ed51e3e31717f	5723848069a21772fd0439ce	~Ranged=90 ~Hitpoints=90 ~Attack=80 ~Strength=80 ~Defence=80 ~Prayer=74 DRAGON_SLAYER_II	-
+Killing Vyrewatch Sentinels	15258203	88e2220510d3737f5c98fa8d	2dd9a9bc85a5203a52a30fe3	Prayer=43 SINS_OF_THE_FATHER	The guide assumes high melee stats.
+Killing wizards	15271238	66708b3f11e601798e6af99b	761182382543ab417e7cd181	~Combat=20	-
+Killing Wyrms (Slayer)	15392183	6af670545754f2b3298d734e	3b602e03a869bf6aa06cb29a	Slayer=62 ~Ranged=70|Magic=70 ~Prayer=37 PRIEST_IN_PERIL *FAIRYTALE_II__CURE_A_QUEEN	Check the current Slayer assignment.
+Killing Yama (Contract of Catalyst Acquisition, duo)	15314778	8a3f0c51de0381befeb7f70c	c35a9bc584d5d68d5c051603	Magic=99 Hitpoints=99 Prayer=77 Defence=75 A_KINGDOM_DIVIDED	Check team size and combat setup.
+Killing Yama (Contract of Shard Acquisition, duo)	15310070	842e461e32c38703e6200c5e	c35a9bc584d5d68d5c051603	Magic=99 Hitpoints=99 Prayer=77 Defence=75 A_KINGDOM_DIVIDED	Check team size and combat setup.
+Killing Yama (solo)	14970700	b4fbe84d7b4cb17efe04da7d	7f60c55275097893c2e72b08	~Attack=80 ~Strength=80 ~Defence=75 Magic=82 Hitpoints=80 ~Prayer=77 A_KINGDOM_DIVIDED	-
+Killing Zalcano	15122641	ac492ab98250710186d30f87	9b4f90af2f2f14dc26a1f672	Mining=70 SONG_OF_THE_ELVES	-
+Killing Zalcano (Experience)	15240512	ac492ab98250710186d30f87	9b4f90af2f2f14dc26a1f672	Mining=70 SONG_OF_THE_ELVES	-
+Killing Zamorak monks	15314791	3e9d12a2872c91e72ba539e8	781b349d87ae3306b8bfdfb3	Ranged=40 Defence=20|DRAGON_SLAYER_I	-
+Killing zombie pirates (Budget)	15392178	b83203add66dca5c2bc4a795	3190cc1d371314843c899c01	Attack=60 Prayer=37 ~HAUNTED_MINE WILDERNESS_MEDIUM	-
+Killing zombie pirates (Max efficiency)	15392152	279e8a75693af411ec4028c6	080416e69d3157942a6330cf	~Ranged=80 Prayer=37 DWARF_CANNON ~ANIMAL_MAGNETISM ~HAUNTED_MINE WILDERNESS_MEDIUM ~WESTERN_HARD	-
+Killing Zulrah	15380484	fea18092eec3d87b02279965	185dd366822683f1254a632a	~Defence=70 ~Ranged=80|Magic=85 ~Hitpoints=80 ~Prayer=45 *REGICIDE	-
+Killing Zulrah (max efficiency)	15316869	a273068743422a0ee4829c05	a330225bced5bd945da8317e	~Defence=70 ~Ranged=95 ~Magic=95 ~Prayer=77 *REGICIDE	-
+Last Man Standing	14748863	2fdb161240fb916f5087be94	2f8c45aebfb7dc8cbed448ea	Total=750 Total=1500|QP=30	Verify the time played on members worlds.
+Looting Branda the Fire Queen	15392727	08bc73e7052281fe59427a51	8cdf7cd7f21eaeba13d19d70	~Attack=70 ~Strength=70 Ranged=70 ~Prayer=70 ~Magic=75 ~Runecraft=50	-
+Looting Eldric the Ice King	15392728	08bc73e7052281fe59427a51	8cdf7cd7f21eaeba13d19d70	~Attack=70 ~Strength=70 Ranged=70 ~Prayer=70 ~Magic=75 ~Runecraft=50	-
+Looting ogre coffins	15340869	e087070cfc47d92ae9028839	c4631f1b4f99b1f76dfd74e3	-	Check eligibility to start Zogre Flesh Eaters.
+Making adamant brutal arrows	14925396	fa1011067e926e355f7616c3	2649e99bd292aabfe0a99d83	Fletching=62 ZOGRE_FLESH_EATERS	-
+Making anchovy pizzas	14199425	9ca69f96a9f04ffa59b66f7c	4b800cb460d76e433eedd0a7	Cooking=55	-
+Making avantoe potions	15250771	c24d6433ba287340815a9dc0	d3a2decf7682756c3fede9b8	Herblore=50 DRUIDIC_RITUAL	-
+Making birdhouse traps	15387170	f333c8e95eaa207928fb1ac7	a79f4d2e94f16963bf3bed4d	Crafting=25	-
+Making cadantine potions	15250775	1f02727b765e03a0390aef93	73f2f2bb55fb95f5c602dd14	Herblore=66 DRUIDIC_RITUAL	-
+Making chocolate cake	14380732	50f77deb0329a00d2fc23fc4	23c4a8fac7350cfaeae0ef2f	Cooking=50	-
+Making divine bastion potions	14856546	ddc224530d2dd9e29a3e89ff	b9c39f14d6141ffdabc23d45	Herblore=86 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine battlemage potions	15234809	ddc224530d2dd9e29a3e89ff	b9c39f14d6141ffdabc23d45	Herblore=86 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine magic potions	14997843	794ada325f35ecfc7ae583ea	3696fb3fa5c4043a2b7a85a9	Herblore=78 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine ranging potions	14473361	d0d309ce8ef4fc04516af889	dcfa64f9400fdde5b17f8291	Herblore=74 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine super attack potions	14473364	a61ff24f576d87a861735568	53501981cbe9fb27597af342	Herblore=70 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine super combat potions	14988001	223688d1a4e5a0a063ab377b	f2c18fee9008203e9110c362	Herblore=97 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine super defence potions	14473363	a61ff24f576d87a861735568	53501981cbe9fb27597af342	Herblore=70 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making divine super strength potions	14473362	a61ff24f576d87a861735568	53501981cbe9fb27597af342	Herblore=70 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Making dough at Cooks' Guild	14488874	e1c72d851cdaf2394af2d25d	ab5b2c2716e9e692eacd1df3	Cooking=32	-
+Making dwarf weed potions	15250759	7f6a1a40af384ac3e06a35d4	d6219ed2947b408b6e0a187e	Herblore=72 DRUIDIC_RITUAL	-
+Making dyes	15428980	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Making elemental battlestaves (Ironman)	15114598	8a6255fe338f2c0f557d47e5	47e97c7493d6730b75e41b7f	Crafting=58 Magic=60	Assumes an Ironman account.
+Making flour	14380730	bc8f5d8a20e3c4e6fba77aae	ab5b2c2716e9e692eacd1df3	~Cooking=32	-
+Making gloves of silence	15128615	8fd452b9d7d2f043465b7cf4	e3b0c44298fc1c149afbf4c8	-	-
+Making guam potions	15250776	d72b7f13bd333083ff46b164	511709d3625829662851ee8e	Herblore=3 DRUIDIC_RITUAL	-
+Making Guthix rests	14986134	78d72c8aec9194793d37c5d6	1da5185404ad5c79a774a947	Herblore=18 DRUIDIC_RITUAL ONE_SMALL_FAVOUR	-
+Making harralander potions	15250777	ef000bd6d2c9b47d69f023aa	fb00fef45554ff24145a9172	Herblore=22 DRUIDIC_RITUAL	-
+Making irit potions	15250783	f8ada81af65eb0cbfb6ee418	66c043559081a269836c4b39	Herblore=45 DRUIDIC_RITUAL	-
+Making kwuarm potions	15250766	00bbdbca90d19f460ff33192	c7fcc32025b0cc4a07e817e1	Herblore=55 DRUIDIC_RITUAL	-
+Making lantadyme potions	15250763	6ad001d765b51e4a832f5b3b	e5a848b4d14b228917137ac2	Herblore=69 DRUIDIC_RITUAL	-
+Making magic pyre logs	14849812	82367fe05bbee2bda6efe80b	e3b0c44298fc1c149afbf4c8	SHADES_OF_MORTTON	-
+Making mahogany planks	15319346	b8f73519cd0172014abc8415	e3b0c44298fc1c149afbf4c8	CHILDREN_OF_THE_SUN	-
+Making mahogany planks (max efficiency)	14968106	b07313f37d4d0b6c36ae55d0	e3b0c44298fc1c149afbf4c8	-	-
+Making mahogany planks at the Woodcutting Guild	14765995	2a89cd58310355544a93d50d	0c74f27f3168e9c93b8ab849	Woodcutting=60	-
+Making oak planks	14355605	3010e416dce7f42f2f8d9403	725ebb3c7be431f8497d40ed	Firemaking=50 ENLIGHTENED_JOURNEY	Check the unlocked balloon routes.
+Making oak planks (Auburnvale)	15128529	46b14b244d2cddc518afbcbd	e3b0c44298fc1c149afbf4c8	CHILDREN_OF_THE_SUN	-
+Making pastry dough	15128189	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Making pie shells	14221361	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Making pineapple pizzas	15392907	3764fbde67be9a36fdbc1d0a	87deb898590ac1c21452d6fe	Cooking=65	-
+Making pizza bases	14380735	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Making prayer potions	15423336	761ce2835915c5c724b3aab6	fc067c4d209db4ffe964b3c4	Herblore=38 ~Herblore=60 DRUIDIC_RITUAL	-
+Making ranarr potions	15301402	83bd06af2d7dcf8b7c0a2a11	bb3b52f8eaf47d6579b7ff49	Herblore=30 DRUIDIC_RITUAL	-
+Making raw admiral pies	14026997	d70f904f82caf5f1c7df4de3	2b7acd895aad468124d2a8ba	Cooking=70	-
+Making raw summer pies	14792507	a85ad7f0455ea9e96ccedbcf	68a6c804af249946886ffc62	Cooking=95	-
+Making raw wild pies	14272533	8a7888430b7fdb7f68ba74fa	0fba1898961231d2f7923f1c	Cooking=85	-
+Making redwood pyre logs	15404125	82367fe05bbee2bda6efe80b	e3b0c44298fc1c149afbf4c8	SHADES_OF_MORTTON	-
+Making sacred oil	14963542	e50366dcd0afa145663b8da1	5bc5f33eb7500dfb4d81cea9	Crafting=20 ~Combat=81 SHADES_OF_MORTTON MORYTANIA_HARD	-
+Making sanfew serum(4)	15392917	b01ec1cb495c4e324d94b197	996bae0fc8fa3d9aac38646e	Herblore=65 ZOGRE_FLESH_EATERS DRUIDIC_RITUAL	-
+Making snapdragon potions	15250762	ed22dff6825242a706512c83	e183766ade2148a75b9aeed0	Herblore=63 DRUIDIC_RITUAL	-
+Making super combat potions (with prescription goggles)	15019915	d2ba1f30abe648c8b7f4ba54	1e2b2a2651d893cd6e553395	Herblore=90 DRUIDIC_RITUAL	-
+Making teak planks	15014354	cc8f5711a518e6efc9f17d69	725ebb3c7be431f8497d40ed	Firemaking=50 ENLIGHTENED_JOURNEY	Check the unlocked balloon routes.
+Making toadflax potions	15250769	c9a4eaa50319e2d2b8fcfca6	ba978a7b34025fb496a83004	Herblore=34 DRUIDIC_RITUAL	-
+Making toy cats	14455417	1fcfd141b2675f2f546797a7	e1881d557484e24269305856	Crafting=85 Construction=42 ~Construction=50	Check the house workshop and crafting table.
+Making ultracompost	15125395	b07313f37d4d0b6c36ae55d0	e3b0c44298fc1c149afbf4c8	-	-
+Making weapon poison(++)	14961242	51b4f84084319ae42e9a97b6	3d6084e80cacbf23b9364a1f	Herblore=82 DRUIDIC_RITUAL WATCHTOWER	-
+Managing Miscellania	15147467	a4dd71787f00f0587bbb87b0	60447fbe0044bba139759da6	~Woodcutting=45|Farming=10|Herblore=35 THRONE_OF_MISCELLANIA ~ROYAL_TROUBLE	-
+Mastering Mixology	15399741	c4384510c048419a6ee9fa9b	156f7fc8bb4a202ac66ef138	Herblore=60 ~Herblore=81 CHILDREN_OF_THE_SUN DRUIDIC_RITUAL	-
+Mining adamantite ore	15011148	4a57cffe6450dec2267d172d	9b4f90af2f2f14dc26a1f672	Mining=70	-
+Mining adamantite ore (free-to-play)	14381448	c4d55ad6fe292a93b9ee449c	9b4f90af2f2f14dc26a1f672	Mining=70	-
+Mining amethyst	15398214	608eb5be394d26ad7179caec	49e97e7afdb4807d65047b13	Mining=92	-
+Mining and crushing infernal shale (Infernal shale deposit)	14939127	4a26a1c78399b43a0e623c14	f0cfb0d699d5212a5b4b6645	Mining=78 ~Prayer=43 A_KINGDOM_DIVIDED	-
+Mining and crushing infernal shale (Infernal shale rocks)	14939130	4a26a1c78399b43a0e623c14	f0cfb0d699d5212a5b4b6645	Mining=78 ~Prayer=43 A_KINGDOM_DIVIDED	-
+Mining and crushing infernal shale (Tick manipulation)	15403116	4a26a1c78399b43a0e623c14	f0cfb0d699d5212a5b4b6645	Mining=78 ~Prayer=43 A_KINGDOM_DIVIDED	-
+Mining basalt	14520261	be542e6bda7cd3677e70c2a2	7db9e58557ee3ec03baf2d87	Mining=72 MAKING_FRIENDS_WITH_MY_ARM	-
+Mining clay	14380736	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Mining coal (free-to-play)	14997913	b09440544d9ed6514ee8d15b	085dee2975e950521f623ae2	Mining=35 ~Mining=41 ~Combat=65	-
+Mining coal and superheating Adamantite bars	14997912	7db783a8510f8a40fda96f70	638a66976110e121d20fffeb	Mining=30 ~Mining=60 Smithing=70 Magic=43	-
+Mining coal and superheating Mithril bars	14997911	1dacadd76dd1721bbf8a806e	e44fab4f5405e251016f8853	Mining=30 ~Mining=60 Smithing=50 Magic=43	-
+Mining coal and superheating Runite bars	14997906	d666f6b5056afed37cfbdb61	22207474ada66de2d74c1324	Mining=30 ~Mining=60 Smithing=85 Magic=43	-
+Mining gemstones	15218966	619197d4576d06fad8289457	f613ddcd8bba11f48d63cf92	Mining=40 ~Mining=61 SHILO_VILLAGE	Check the medium Karamja diary.
+Mining gold ore (Crafting Guild)	14389356	a99054f311981b9268e381cc	1db573618b823f36beab6a46	Mining=40 Crafting=40	-
+Mining gold ore (free-to-play)	14389088	834d14d4ae98d2359666b315	c2fd2c9c0dc266bbf24701c9	Mining=40 ~Combat=65	-
+Mining iron ore	15395712	fc12f77755ab69e9d3b40af8	4d402524e46e49d8c1a8f64a	Mining=15	-
+Mining iron ore (free-to-play)	14444202	4282b743890172b43e517a4e	9c960836b4bbe65fc1a0d309	Mining=15 ~Combat=13	-
+Mining lead ore	15257997	4dbd5e9b6b553d53eced23d5	8308c2b41baf4790402d0732	Mining=25 ~Mining=41 PANDEMONIUM	-
+Mining lead ore (Deepfin mine)	15277248	e96f47b2ed5491f489db996f	d2c02fab5bc57d7657825ccb	Mining=25 Sailing=67 Construction=70 ~Mining=60 PANDEMONIUM	-
+Mining rubium splinters	15276351	cf514275148cca7144601c9c	35931d4ef1795a09f50339ef	Mining=48 ~Mining=72 Sailing=60 Construction=70 PANDEMONIUM	-
+Mining runite ore	15232967	60b8e425a2fe9a5bb65c9949	6d1dfc25799dca52b5ec2812	Mining=85	Check access to your chosen mine.
+Mining runite ore (free-to-play)	14863994	437f8faf439322706261648e	71d134bc951c87b263e6d176	Mining=85	-
+Mining salts	14363626	be542e6bda7cd3677e70c2a2	7db9e58557ee3ec03baf2d87	Mining=72 MAKING_FRIENDS_WITH_MY_ARM	-
+Mining volcanic ash	14381272	be63d2d694313aa4c4adec2a	d4cf4c0b52b2080b32936dd2	Mining=22 ~Mining=41 BONE_VOYAGE	-
+Moons of Peril	15399704	333f85bb7fd914a979b9d2f2	e7279ae3a2e53c45da5b38a0	~Attack=70 ~Strength=70 ~Defence=70 ~Prayer=70 Hunter=20 Cooking=30 Herblore=38 ~Hunter=50 ~Cooking=50 ~Herblore=50 PERILOUS_MOONS	-
+Motherlode Mine	15195514	94f5a970d58ac7c83ced03cf	6d1dfc25799dca52b5ec2812	Mining=85	-
+Nechrecycling	15325170	1bb370f47305991e6d9b2c3e	8669f7fdf780cee43260d4b9	Magic=55	-
+Opening crystal chests	15381275	c247a707637543e67cc30daf	7bcc65838a41957bb969eb4f	Construction=10	-
+Opening eclectic impling jars	14831217	c7ac9c7dec376742ba5c5ef8	545dd261bd3149bf6f2f3468	~Construction=42 ~Magic=96	Individual clue steps have additional requirements.
+Opening essence impling jars	14831213	c7ac9c7dec376742ba5c5ef8	545dd261bd3149bf6f2f3468	~Construction=42 ~Magic=96	Individual clue steps have additional requirements.
+Opening grubby chests	15381027	756af995e1d0b7f2aec64d89	87eb349667c654865fdae7dc	Thieving=57	-
+Opening herb boxes	15374613	50b23be7ee670e0409003d5a	e3b0c44298fc1c149afbf4c8	-	Requires 142,500 Nightmare Zone points.
+Opening sinister chests	14841359	54490664cb6c553316bbd1b4	86344cd5d656aa918f50b1b7	Agility=49 ~Magic=58	-
+Picking bananas	15422924	dc910f44a7d4df3960c5768f	e3b0c44298fc1c149afbf4c8	-	-
+Picking cactus spines	14891671	8cc4e4e62d93481104c192a7	bf7ff1a350341116888c553c	Farming=55	Requires the mature crop.
+Picking coconuts	15114408	f984d8f701c9361c8ea25d80	a839910bdf5b5e5da3108a4f	Farming=68 ~Farming=85 +MOURNINGS_END_PART_I THE_GRAND_TREE	Requires the mature crop.
+Picking papayas	15114409	050fefcfdc6d81dbdf06d7c4	44358c61202f44f81aca465d	Farming=57 ~Farming=85 +MOURNINGS_END_PART_I THE_GRAND_TREE	Requires the mature crop.
+Picking up chisels	14520769	24d19114878658c721c2f67d	b821ff654b5c331bc0d603b9	Runecraft=27 TEMPLE_OF_THE_EYE	-
+Pickpocketing elves	15271737	c22162c62226843711cfd15c	71c547154e14950595c98e99	Thieving=85 ~Thieving=99 ~Agility=50 ~Magic=47 ~Herblore=93 SONG_OF_THE_ELVES ~A_KINGDOM_DIVIDED ~ARDOUGNE_HARD	-
+Pickpocketing H.A.M. members	15136913	5a9b7140447af157562dbe51	89e09828455a7dbf14673848	Thieving=15 ~Thieving=92 ~Magic=96 ~Construction=27 ARDOUGNE_HARD	Individual clue steps have additional requirements.
+Pickpocketing Knights of Ardougne	15372558	f3ea75e0a23fed38929a0edb	2119e8b52cfd9daef639d2c7	Thieving=55 ~Thieving=95 ~Magic=47	-
+Pickpocketing master farmers	15341980	e5eb4d016b761ceebec21524	64feaab46ffe4cb44198eec9	Thieving=38 ~Thieving=94 ~Agility=50 ~Farming=85 ~ARDOUGNE_HARD|Thieving=99	-
+Pickpocketing paladins	15319196	738036b148ee1bc1d78a5102	d62af298c8e0e7a07e482b62	Thieving=70 ~Thieving=99 ~Agility=50 ARDOUGNE_MEDIUM	-
+Pickpocketing vyres	15367078	0de8e2f5e47f644ebf9f1154	6982fcbc772d9bd5638f7637	Thieving=82 ~Thieving=99 ~Agility=50 ~Magic=47 ~A_KINGDOM_DIVIDED ~ARDOUGNE_HARD SINS_OF_THE_FATHER	-
+Planting Celastrus sapling	14972911	78312f2416fe5d57dd6ddeb5	ff951fa793cde4153d2c13a1	Farming=85 FAIRYTALE_I__GROWING_PAINS	-
+Planting Crystal acorn	14988235	42e4e8ef346e31a344c50214	df2c07cc3ce44ce288d38d88	Herblore=97 Farming=74 DRUIDIC_RITUAL SONG_OF_THE_ELVES	-
+Planting flower seeds	14727226	b07313f37d4d0b6c36ae55d0	e3b0c44298fc1c149afbf4c8	-	-
+Poisoning ammunition	15302386	b07313f37d4d0b6c36ae55d0	e3b0c44298fc1c149afbf4c8	-	-
+Recharging rings of wealth	15270921	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Sac jacking	15358615	4071f04d6b15ddcace17da93	8669f7fdf780cee43260d4b9	Magic=55 PRIEST_IN_PERIL	-
+Salvaging Fremennik shipwrecks	15355838	a696546ae2bbb2f413dfc322	fb29d5a13f50f5740dc79f37	Sailing=80 Construction=72 Magic=55 PANDEMONIUM	Check salvaging hook and ship equipment.
+Salvaging large shipwrecks	15255105	40d51127a22fd196d67d1e42	cd04a451c4fc74c71a420dba	Sailing=53 Construction=30 Magic=55 PANDEMONIUM	Check salvaging hook and ship equipment.
+Salvaging mercenary shipwrecks	15255092	a948adaa1a013ef0eb177814	61ecf0e24fdf7c95b269e63d	Sailing=73 Construction=59 Magic=55 PANDEMONIUM	Check salvaging hook and ship equipment.
+Salvaging merchant shipwrecks	15276588	d641f09294dbe6e4a3420971	bf584d6e6bd047abda26efe2	Sailing=87 Construction=66 Magic=55 PANDEMONIUM	Check salvaging hook and ship equipment.
+Salvaging pirate shipwrecks	15255112	fdc2853a6ca0adcdb76014e4	64cddd5548c722e4b992fcc7	Sailing=64 Construction=52 Magic=55 PANDEMONIUM	Check salvaging hook and ship equipment.
+Selling archery supplies	15413709	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Selling hardleather bodies	14704828	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Selling silk to silk merchant	14373034	6f9a2724009c1ecbb726396d	d0d8cf2c963fd9d297d5e75c	Magic=51 PLAGUE_CITY	-
+Slaying Venators	15364487	d87a79edbabbd7afaf66f166	c56d4b4d86fe72db230d7ad6	Slayer=74 ~Hitpoints=80 ~Attack=80 ~Strength=80 ~Defence=80 ~Magic=55 ~Prayer=70 ~Agility=73 ~Construction=67 THE_BLOOD_MOON_RISES	-
+Smelting adamantite bars (Superheat Item)	15352277	f074970fe4996385915d4bed	41eb78a039c4a0c818c464a1	Smithing=70 Magic=43	-
+Smelting adamantite bars at Blast Furnace	15173737	7a7463718c7a34e2d60d15f7	58e8facbeafb7358b71620c4	Smithing=70 +THE_GIANT_DWARF	-
+Smelting bronze bars	14640351	cc73fa93db9391f5b41282fb	111374f40a8baed86f668829	Smithing=1	-
+Smelting iron bars	15414543	f629a67b712dc3a860c578df	b214c0d58fc89d6edf46fb98	Smithing=15	-
+Smelting iron bars at Blast Furnace	14311276	22a073102c384900fca2b324	b214c0d58fc89d6edf46fb98	Smithing=15 ~Smithing=60 +THE_GIANT_DWARF	-
+Smelting mithril bars at Blast Furnace	15071275	0a45f766e9c3f7b1a41f48cb	b30d7e69d761a9de07445518	Smithing=50 ~Smithing=60 +THE_GIANT_DWARF	-
+Smelting runite bars	14640352	e849120270ae64a7ca9f037c	03570f64ecd4a633ab9d68d7	Smithing=85	-
+Smelting runite bars (Superheat Item)	15392172	89293b4326f0c87bcc3ea9c6	8f45e53f76475c3d5d5af94b	Smithing=85 Magic=43	-
+Smelting runite bars at Blast Furnace	15252795	8b0bf3cc1259343db5d811d5	03570f64ecd4a633ab9d68d7	Smithing=85 +THE_GIANT_DWARF	-
+Smelting runite bars at Blast Furnace (Player-to-player trading)	15352654	8b0bf3cc1259343db5d811d5	03570f64ecd4a633ab9d68d7	Smithing=85 +THE_GIANT_DWARF	Requires another player for trades.
+Smelting silver bars	15260367	c070ecb1b0981a5cec6c3150	87c200e6f3a090257f192b44	Smithing=20	-
+Smelting steel bars	15415332	25750b6b21e241822a513b39	4bb31f24b167696ce9092d3a	Smithing=30	-
+Smelting steel bars at Blast Furnace	15415573	3dc58c46c16d0c7eff77962f	7a72bcda9dc948ffa22bcf4a	Smithing=30 +THE_GIANT_DWARF	-
+Smithing bronze dart tips	14355612	d9dca51b909ca2d67e0aed94	a4df510be124bbfb759c64b3	Smithing=4 THE_TOURIST_TRAP	-
+Smithing cannonballs (Grimstone Dungeon)	15209603	6cd221b0b425a22fa27dda43	5721c94904bd99becf0dd560	Smithing=35 Sailing=87 PANDEMONIUM DWARF_CANNON	-
+Smithing iron dart tips	14433216	c9d14948ca05fd4f76710434	d0fd2e9e20cd5c5a6bf03fa4	Smithing=19 THE_TOURIST_TRAP	-
+Smithing mithril dart tips	14312341	b31bd784f85013422626735f	432e8ae055a789ee9fa7551c	Smithing=54 THE_TOURIST_TRAP	-
+Smithing rune items	15394528	a7846800d5dd60890f239fd9	9de4ec916bf29c4b0fe02d17	Smithing=99	-
+Smithing rune items (Player-to-player trading)	15384820	a7846800d5dd60890f239fd9	9de4ec916bf29c4b0fe02d17	Smithing=99	Requires another player for trades.
+Smithing steel cannonballs	15288929	57778f267704ba4dc294af6a	5721c94904bd99becf0dd560	Smithing=35 DWARF_CANNON	-
+Smithing steel dart tips	14381379	b105d79da59a80f186661c1c	917d57a5574008d01b6ddd12	Smithing=34 THE_TOURIST_TRAP	-
+Spinning flax to bow strings	14963290	e1bf78bbb99cc8d65ff276b9	acbf567e0771408d9a538780	Crafting=10	-
+Stealing cave goblin wire	15132210	db2827f87a1601f6ae5200d7	80b00ecea2a2cbad9a144d07	Thieving=44 DEATH_TO_THE_DORGESHUUN	-
+Stealing from Rogues' Castle chests	15392813	5d9e22690027033ee794afaf	e24c36b821d158dcc4dbc714	Thieving=84 Prayer=43 WILDERNESS_MEDIUM ~WILDERNESS_HARD	-
+Stealing valuables	15154565	ea727839c046c5667eb5843f	347f53ce1a0526bf13423c5e	Thieving=50 CHILDREN_OF_THE_SUN	-
+Stealing Wydin's bananas	14379455	c453f9b2cdf202707332a323	e3b0c44298fc1c149afbf4c8	PIRATES_TREASURE	-
+Stranglewood fishing	15325314	be555dd93df5cb2c72970bc8	019a300c002bb9a07422522b	Fishing=63 *DESERT_TREASURE_II__THE_FALLEN_EMPIRE	-
+Stringing amulets	15355234	5d780d83151588c81bca924b	2853b3856e55c81d4a262981	Crafting=1	-
+Stringing magic longbows	14355611	45e18d138e5f7145d7f04032	4fd7b52f7b98c142f5d8ed5e	Fletching=85	-
+Stringing maple longbows	14355713	40bd16c3a271c353a5750793	58c1efc6a2dd71f7ec7f6603	Fletching=55	-
+Stringing yew longbows	14471294	158dbc9cb705b1899d2aa0d6	f0b68955da8d2f3e7eb742d4	Fletching=70	-
+Subduing Tempoross	15312504	f6af751984f4c65f97c6a899	d82cf7dd50a2b9dde8c722f7	Fishing=35	-
+Taking from the infinite money bag while picking up coin spawns in Varrock West bank	14824293	53716e7f1e032662d02c04c0	e3b0c44298fc1c149afbf4c8	-	Check Crack the Clue III progress.
+Tanning black dragonhide	14719661	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Tanning blue dragonhide	14719658	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Tanning cowhide	15304759	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Tanning green dragonhide	14719659	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Tanning red dragonhide	14719657	759414f038f5e2d0f11ec3ea	e3b0c44298fc1c149afbf4c8	-	-
+Temple Trekking	14949224	a3c71a4f03746348ad43a602	c42b8fff1f83dac4eb614167	~Combat=60 IN_AID_OF_THE_MYREQUE DARKNESS_OF_HALLOWVALE	-
+The Fractured Archive (4-scale)	15401631	00ed27e2ca516ef489a9dc72	35a5cf22e3bc5cb3cd39940b	~Attack=90 ~Strength=95 ~Defence=80 ~Hitpoints=90 ~Ranged=95 ~Magic=94 ~Prayer=77 WHILE_GUTHIX_SLEEPS	Check team size and combat setup.
+The Fractured Archive (Duo)	15418448	00ed27e2ca516ef489a9dc72	35a5cf22e3bc5cb3cd39940b	~Attack=90 ~Strength=95 ~Defence=80 ~Hitpoints=90 ~Ranged=95 ~Magic=94 ~Prayer=77 WHILE_GUTHIX_SLEEPS	Check team size and combat setup.
+The Fractured Archive (Trio)	15401086	00ed27e2ca516ef489a9dc72	35a5cf22e3bc5cb3cd39940b	~Attack=90 ~Strength=95 ~Defence=80 ~Hitpoints=90 ~Ranged=95 ~Magic=94 ~Prayer=77 WHILE_GUTHIX_SLEEPS	Check team size and combat setup.
+Theatre of Blood	15307185	fc57798c4c63c9efa951ac08	2ccf6acb9773c15337dcba55	~Attack=95 ~Strength=99 ~Defence=95 ~Hitpoints=95 ~Ranged=99 Magic=94 ~Prayer=77 PRIEST_IN_PERIL ~DESERT_TREASURE_I ~WESTERN_HARD	Check team size and combat setup.
+Tombs of Amascut (Expert)	15315543	74f7ad2253b5bb9076224c26	ffa1e9e2cddb29b33f9b8d30	~Attack=82 ~Strength=85 ~Defence=80 ~Hitpoints=85 ~Ranged=90 ~Magic=94 ~Prayer=77 BENEATH_CURSED_SANDS	-
+Tombs of Amascut (solo 450 raid level)	15315542	becaa3f05e85b5a519e004da	1cb6f884a49245a30cbaf73b	~Attack=95 ~Strength=95 ~Defence=90 ~Hitpoints=95 ~Ranged=90 Magic=94 ~Prayer=77 BENEATH_CURSED_SANDS	-
+Tombs of Amascut (solo 545 raid level)	15411792	9b115a04cdf2634e4d3b145c	1cb6f884a49245a30cbaf73b	~Attack=95 ~Strength=95 ~Defence=90 ~Hitpoints=95 ~Ranged=90 Magic=94 ~Prayer=77 BENEATH_CURSED_SANDS	-
+Underwater Agility and Thieving	14956022	78fd95aeb18ee550402cfd4b	a415d9f8b67815709dd7fcff	~Agility=60 ~Thieving=65 BONE_VOYAGE	-
+Vyrecycling	15369783	793ce523387415076758a4b3	8669f7fdf780cee43260d4b9	Magic=55 SINS_OF_THE_FATHER	-
+Wilderness Agility Course	15374802	771b5a68d0effbf3b5cb3d9f	0eb988dd507066adeeaf5ded	Agility=52	-
