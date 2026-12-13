@@ -36,7 +36,7 @@ public class WikiFeedTest
             if (n == 1)
             {
                 String table = WikiTest.HOURLY + WikiTest.row("Extra", "120") + "</table>" + WikiTest.RECURRING;
-                json = gson.toJson(Map.of("parse", Map.of("text", table)));
+                json = WikiTest.combined(table, List.of(WikiTest.edit(10, "Farming", 9)));
             }
             else if (n == 2)
             {
@@ -101,7 +101,7 @@ public class WikiFeedTest
                 throw new AssertionError(e);
             }
             String table = WikiTest.HOURLY + WikiTest.row("Extra", "120") + "</table>" + WikiTest.RECURRING;
-            String json = new Gson().toJson(Map.of("parse", Map.of("text", table)));
+            String json = WikiTest.combined(table, List.of(WikiTest.edit(10, "Farming", 9)));
             return new Response.Builder().request(chain.request()).protocol(Protocol.HTTP_1_1)
                 .code(200).message("OK").body(ResponseBody.create(null, json)).build();
         }).build();

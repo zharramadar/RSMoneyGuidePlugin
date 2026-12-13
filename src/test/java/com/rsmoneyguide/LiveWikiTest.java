@@ -26,7 +26,8 @@ public class LiveWikiTest
         try
         {
             List<WikiMethod> methods = wiki.refresh();
-            System.out.println(requests.get() + " feed requests");
+            int initial = requests.get();
+            System.out.println(initial + " initial feed requests");
             long recurring = methods.stream().filter(WikiMethod::recurring).count();
             long supplies = methods.stream().filter(m -> m.supplies).count();
             Map<String, GuideRules> definitions = GuideRules.load();
@@ -45,7 +46,14 @@ public class LiveWikiTest
                 assertTrue(method.url().startsWith(WikiMethod.GUIDE + "/"));
                 previous = method.profit;
             }
-            WikiMethod keys = methods.stream().filter(m -> m.name.equals("Creating crystal keys"))
+            List<WikiMethod> second = wiki.refresh();
+            System.out.println((requests.get() - initial) + " repeat feed requests");
+            assertFalse(second.isEmpty());
+            for (WikiMethod method : second)
+            {
+                assertNotNull(method.requirements);
+            }
+            WikiMethod keys = second.stream().filter(m -> m.name.equals("Creating crystal keys"))
                 .findFirst().orElseThrow();
             WikiArticle guide = wiki.readGuide(wiki.guideRequest(keys));
             assertTrue(guide.guide.contains("crystal keys"));

@@ -46,7 +46,7 @@ final class GuideRules
         }
     }
 
-    private final long revision;
+    final long revision;
     private final String fieldsHash;
     private final String skillsHash;
     final Requirements requirements;

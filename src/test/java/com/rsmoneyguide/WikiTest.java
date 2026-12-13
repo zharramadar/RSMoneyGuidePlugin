@@ -73,14 +73,28 @@ public class WikiTest
         WikiMethod.parse(HOURLY + row("New", "1").replace("Free-to-play", "Unknown") + "</table>");
     }
 
+    static Map<String, Object> edit(long id, String title, long revision)
+    {
+        return Map.of("rcid", id, "type", "edit", "title", title, "revid", revision);
+    }
+
+    static String combined(String table, List<?> changes)
+    {
+        return new Gson().toJson(Map.of("curtimestamp", "2026-12-13T04:00:00Z",
+            "query", Map.of("recentchanges", changes, "pages", List.of(Map.of(
+                "title", "Money making guide", "revisions", List.of(Map.of("content", table, "revid", 10)))))));
+    }
+
     @Test
     public void readsNewGuideAndNewRateThenReusesOnlyUnchangedRules() throws Exception
     {
         Gson gson = new Gson();
         AtomicInteger updates = new AtomicInteger();
         AtomicInteger parses = new AtomicInteger();
+        AtomicInteger requests = new AtomicInteger();
         OkHttpClient http = new OkHttpClient.Builder().addInterceptor(chain ->
         {
+            requests.incrementAndGet();
             Request req = chain.request();
             assertEquals(WikiMethod.HOST, req.url().host());
             assertEquals("/api.php", req.url().encodedPath());
@@ -93,16 +107,22 @@ public class WikiTest
             assertEquals("60", req.url().queryParameter("maxage"));
             assertEquals("60", req.url().queryParameter("smaxage"));
             String json;
-            if ("parse".equals(req.url().queryParameter("action")))
+            if ("recentchanges".equals(req.url().queryParameter("list")))
             {
                 int pass = parses.incrementAndGet();
                 String current = row("New guide", "" + pass);
                 String page = HOURLY + (pass < 3 ? current + row("Withdrawn", "0") : current.replace("45+", "65+"))
                     + "</table>" + RECURRING;
-                json = gson.toJson(Map.of("parse", Map.of("text", page)));
+                assertEquals("1", req.url().queryParameter("rvparse"));
+                Map<String, Object> unrelated = edit(100, "Woodcutting", 72);
+                Map<String, Object> revised = edit(102, WikiMethod.PREFIX + "New guide", 4);
+                Map<String, Object> newer = edit(103, WikiMethod.PREFIX + "New guide", 5);
+                json = combined(page, pass <= 2 ? List.of(unrelated)
+                    : pass == 3 ? List.of(revised, unrelated) : List.of(newer, revised, unrelated));
             }
             else if ("info".equals(req.url().queryParameter("prop")))
             {
+                assertEquals(1, parses.get());
                 assertNull("All relevant revisions found on first page", req.url().queryParameter("gapcontinue"));
                 json = gson.toJson(Map.of("continue", Map.of("gapcontinue", "More", "continue", "gapcontinue||"),
                     "query", Map.of("pages", List.of(
@@ -126,7 +146,9 @@ public class WikiTest
         }).build();
         WikiClient client = new WikiClient(http, gson);
         WikiMethod first = client.refresh().get(1);
+        assertEquals(3, requests.get());
         WikiMethod second = client.refresh().get(1);
+        assertEquals("Price-only changes need one call", 4, requests.get());
         assertEquals(1L, first.profit);
         assertEquals(2L, second.profit);
         assertEquals("Mining=45 BONE_VOYAGE", first.requirements.rules);
@@ -138,8 +160,10 @@ public class WikiTest
         assertEquals(3L, third.get(1).profit);
         assertEquals("Mining=65 BONE_VOYAGE", third.get(1).requirements.rules);
         assertEquals(2, updates.get());
+        assertEquals(6, requests.get());
         // Pass four announces revision five but a stale source response still contains revision four.
         WikiMethod stale = client.refresh().get(1);
+        assertEquals("Edit to the guide alone triggers a source fetch", 8, requests.get());
         assertTrue(stale.requirements.rules.isEmpty());
         assertFalse(stale.requirements.note.isEmpty());
         client.close();

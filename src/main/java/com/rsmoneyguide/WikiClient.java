@@ -26,11 +26,21 @@ import okhttp3.ResponseBody;
 final class WikiClient
 {
     private static final String API = "https://" + WikiMethod.HOST + "/api.php";
+    private static final HttpUrl TABLE = HttpUrl.get(API
+        + "?action=parse&page=Money_making_guide&prop=text&format=json&formatversion=2");
+    // rvparse combines fresh rendered rates with the change window, but is deprecated by MediaWiki.
+    // Fall back to action=parse and full revision checks if the wiki stops returning rendered HTML.
+    private static final HttpUrl COMBINED = HttpUrl.get(API
+        + "?action=query&titles=Money_making_guide&prop=revisions&rvprop=ids%7Ccontent&rvparse=1"
+        + "&list=recentchanges&rcnamespace=0&rctype=edit%7Cnew%7Clog&rcprop=title%7Cids"
+        + "&rclimit=" + WikiChanges.LIMIT + "&curtimestamp=1&format=json&formatversion=2");
     private static final long MAX_BYTES = 8L * 1024 * 1024;
     private final RateLimiter limiter = RateLimiter.create(1.0);
     private final OkHttpClient http;
     private final Gson gson;
-    private final Map<String, GuideRules> cache = new HashMap<>();
+    private Map<String, GuideRules> cache;
+    private WikiChanges previous;
+    private boolean combinedSupported = true;
     private volatile long retryAt;
     private volatile boolean closed;
 
@@ -96,38 +106,95 @@ final class WikiClient
             {
                 throw new InterruptedIOException();
             }
-            if (cache.isEmpty())
+            if (cache == null)
             {
-                cache.putAll(GuideRules.load());
+                cache = GuideRules.load();
             }
 
-            JsonObject page = get(HttpUrl.get(API + "?action=parse&page=Money_making_guide&prop=text&format=json&formatversion=2"));
-            List<WikiMethod> methods = WikiMethod.parse(page.getAsJsonObject("parse").get("text").getAsString());
+            JsonObject root = combinedSupported ? get(COMBINED) : null;
+            String html = renderedTable(root);
+            WikiChanges changes = null;
+            if (html == null)
+            {
+                combinedSupported = false;
+                html = get(TABLE).getAsJsonObject("parse").get("text").getAsString();
+            }
+            else
+            {
+                changes = WikiChanges.read(root);
+            }
+            List<WikiMethod> methods = WikiMethod.parse(html);
             if (methods.stream().noneMatch(WikiMethod::recurring)
                 || methods.stream().noneMatch(m -> !m.recurring() && !m.supplies))
             {
                 throw new IOException("Missing wiki table");
             }
-            Map<String, Long> revisions = revisions(methods);
+
+            boolean incremental = changes != null && changes.covers(previous);
+            Map<String, Long> expected = incremental ? new HashMap<>() : revisions(methods);
+            Map<String, GuideRules> next = new HashMap<>();
             List<WikiMethod> changed = new ArrayList<>();
             for (WikiMethod method : methods)
             {
                 GuideRules known = cache.get(method.name);
-                if (known != null && known.matches(revisions.getOrDefault(method.name, -1L), method.skills))
+                long revision = incremental && known != null ? known.revision : expected.getOrDefault(method.name, -1L);
+                if (changes != null)
+                {
+                    // A recent edit can be newer than a cached index page, including on the first check.
+                    revision = Math.max(revision, changes.latest(method.name));
+                }
+                if (known != null && known.matches(revision, method.skills))
                 {
                     method.requirements = known.requirements;
+                    next.put(method.name, known);
                 }
                 else
                 {
+                    expected.put(method.name, revision);
                     changed.add(method);
                 }
             }
             for (int i = 0; i < changed.size(); i += 40)
             {
-                update(changed.subList(i, Math.min(changed.size(), i + 40)), revisions);
+                update(changed.subList(i, Math.min(changed.size(), i + 40)), expected, next);
             }
-            cache.keySet().retainAll(methods.stream().map(m -> m.name).collect(Collectors.toSet()));
+            if (cancelled || closed)
+            {
+                throw new InterruptedIOException();
+            }
+            // Don't skip the next index check if any source was missing or behind its advertised revision.
+            cache = next;
+            previous = next.size() == methods.size() ? changes : null;
             return methods;
+        }
+
+        private String renderedTable(JsonObject root)
+        {
+            if (root == null || !root.has("query"))
+            {
+                return null;
+            }
+            JsonObject query = root.getAsJsonObject("query");
+            if (!query.has("pages") || query.getAsJsonArray("pages").size() != 1)
+            {
+                return null;
+            }
+            JsonObject page = query.getAsJsonArray("pages").get(0).getAsJsonObject();
+            if (!page.has("revisions") || page.getAsJsonArray("revisions").size() != 1)
+            {
+                return null;
+            }
+            JsonObject rev = page.getAsJsonArray("revisions").get(0).getAsJsonObject();
+            if (rev.has("slots"))
+            {
+                rev = rev.getAsJsonObject("slots").getAsJsonObject("main");
+            }
+            if (rev == null || !rev.has("content") || !rev.get("content").isJsonPrimitive())
+            {
+                return null;
+            }
+            String content = rev.get("content").getAsString();
+            return content.stripLeading().startsWith("<") && content.contains("<table") ? content : null;
         }
 
         private Map<String, Long> revisions(List<WikiMethod> methods) throws IOException
@@ -160,7 +227,8 @@ final class WikiClient
             throw new IOException("Too many wiki continuations");
         }
 
-        private void update(List<WikiMethod> changed, Map<String, Long> revisions) throws IOException
+        private void update(List<WikiMethod> changed, Map<String, Long> revisions,
+                            Map<String, GuideRules> next) throws IOException
         {
             Map<String, WikiMethod> byTitle = changed.stream()
                 .collect(Collectors.toMap(m -> WikiMethod.PREFIX + m.name, m -> m));
@@ -184,7 +252,7 @@ final class WikiClient
                 }
                 String content = rev.getAsJsonObject("slots").getAsJsonObject("main").get("content").getAsString();
                 GuideRules rules = GuideRules.update(cache.get(method.name), revision, content, method.skills);
-                cache.put(method.name, rules);
+                next.put(method.name, rules);
                 method.requirements = rules.requirements;
             }
             for (WikiMethod method : changed)
@@ -222,7 +290,7 @@ final class WikiClient
         HttpUrl cached = url.newBuilder().addQueryParameter("maxage", "60")
             .addQueryParameter("smaxage", "60").build();
         Request request = new Request.Builder().url(cached)
-            .header("User-Agent", "MoneyGuide/1.0.1 (RuneLite plugin; https://github.com/zharramadar/RSMoneyGuidePlugin)")
+            .header("User-Agent", "MoneyGuide/1.0.2 (RuneLite plugin; https://github.com/zharramadar/RSMoneyGuidePlugin)")
             .build();
         return http.newCall(request);
     }
@@ -261,10 +329,16 @@ final class WikiClient
             {
                 if (root != null && root.get("error").isJsonObject())
                 {
-                    JsonElement code = root.getAsJsonObject("error").get("code");
+                    JsonObject error = root.getAsJsonObject("error");
+                    JsonElement code = error.get("code");
                     if (code != null && ("ratelimited".equals(code.getAsString()) || "maxlag".equals(code.getAsString())))
                     {
                         retryAt = retryTime(response.header("Retry-After"), System.currentTimeMillis());
+                    }
+                    else if (call.request().url().queryParameter("rvparse") != null && error.has("info")
+                        && error.get("info").getAsString().contains("rvparse"))
+                    {
+                        return root;
                     }
                 }
                 throw new IOException("Wiki API error");
